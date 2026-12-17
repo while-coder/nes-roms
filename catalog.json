@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-13",
+  "updated_at": "2026-12-18",
   "rom_url_base": "https://raw.githubusercontent.com/while-coder/nes-roms/main/roms/",
   "games": [
     {
@@ -394,19 +394,6 @@
       "download_url": "0018%E6%B0%B4%E4%B8%8A%E9%AD%82%E6%96%97%E7%BD%97%EF%BC%9A%E8%B5%A4%E5%BD%B1%E6%88%98%E5%A3%AB%EF%BC%88%E6%97%A0%E6%95%8C%E7%89%88%EF%BC%89.nes",
       "file_size": 262160,
       "sha256": "f27f06b9a601ccc7c0aa697ee090201037dd90e9803d31a246ccd5b977f7c578",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7d8111d0a543ab92c95fc385.png"
-    },
-    {
-      "name": "赤影战士(水上魂斗罗)",
-      "genre": "动作游戏",
-      "publisher": "Natsume",
-      "tags": [
-        "水上魂斗罗"
-      ],
-      "download_url": "0018%E8%B5%A4%E5%BD%B1%E6%88%98%E5%A3%AB%28%E6%B0%B4%E4%B8%8A%E9%AD%82%E6%96%97%E7%BD%97%29.nes",
-      "file_size": 262160,
-      "sha256": "3ede04a9145cc9dbb5613e2afdf05c6c8ab77ecc2cc286a708153dfe8b3cae9d",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7d8111d0a543ab92c95fc385.png"
     },
@@ -1664,16 +1651,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/574d93ab58d985b1fa3507e3.png"
     },
     {
-      "name": "烟山90坦克",
-      "genre": "动作游戏",
-      "publisher": "Namco",
-      "download_url": "0142%E7%83%9F%E5%B1%B190%E5%9D%A6%E5%85%8B.nes",
-      "file_size": 40976,
-      "sha256": "ec453e7e3cc1d49d11d5860ced7f9e1235e2c7d33927bd6073b631754dc08dbb",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/574d93ab58d985b1fa3507e3.png"
-    },
-    {
       "name": "四季坦克",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -1681,16 +1658,6 @@
       "file_size": 40976,
       "sha256": "57da057253f37ea7677aef88f0df132b385294c9e22d2890c155af586af255cd",
       "mapper": 0
-    },
-    {
-      "name": "坦克大战90坦克-船-枪版",
-      "genre": "动作游戏",
-      "publisher": "Namco",
-      "download_url": "0144%E5%9D%A6%E5%85%8B%E5%A4%A7%E6%88%9890%E5%9D%A6%E5%85%8B-%E8%88%B9-%E6%9E%AA%E7%89%88.nes",
-      "file_size": 40976,
-      "sha256": "ec453e7e3cc1d49d11d5860ced7f9e1235e2c7d33927bd6073b631754dc08dbb",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/574d93ab58d985b1fa3507e3.png"
     },
     {
       "name": "坦克大战2008加速汉化版",
@@ -1829,39 +1796,6 @@
       "sha256": "8ca82199a9e41b9c4bebc6bac4b86cbebedf44825c5d8a6a08a3b0c2da0cb055",
       "mapper": 2,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/559160c839f18337afae8e1f.png"
-    },
-    {
-      "name": "洛克人2无限人血",
-      "genre": "平台游戏",
-      "publisher": "Capcom",
-      "download_url": "0160%E6%B4%9B%E5%85%8B%E4%BA%BA2%E6%97%A0%E9%99%90%E4%BA%BA%E8%A1%80.nes",
-      "file_size": 262160,
-      "sha256": "548f0d678f113802796e3198bcf00643fa864a0f69580f10d0968c92cd4fcb2e",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/106535e82c596e969a35602c.png"
-    },
-    {
-      "name": "洛克人3 (命无限)",
-      "genre": "平台游戏",
-      "publisher": "Capcom",
-      "tags": [
-        "命无限"
-      ],
-      "download_url": "0161%E6%B4%9B%E5%85%8B%E4%BA%BA3%20%28%E5%91%BD%E6%97%A0%E9%99%90%29.nes",
-      "file_size": 393232,
-      "sha256": "8f7d340b1ab5a2e63515ede733fc6401984916fc03b9b230db2af218a8d1f331",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/0e9e786a37d902e036264b2b.png"
-    },
-    {
-      "name": "洛克人4 无限血",
-      "genre": "平台游戏",
-      "publisher": "Capcom",
-      "download_url": "0162%E6%B4%9B%E5%85%8B%E4%BA%BA4%20%E6%97%A0%E9%99%90%E8%A1%80%20.nes",
-      "file_size": 524304,
-      "sha256": "013a8e3aeaf75244a11f187ddfae6c082d501aa9cd320dad71f6f1e2cbc72423",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3c6df0b4de15ef3badf7758b.png"
     },
     {
       "name": "洛克人5 无敌版",
@@ -2140,29 +2074,6 @@
       "sha256": "7a91dd8b2a2b404e3c06ce8a1e3cd885de822ab5d63178bad04b9da107792327",
       "mapper": 91,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/9f0d064f7c3c8eabb69865ae.png"
-    },
-    {
-      "name": "九人街霸(中文)",
-      "genre": "格斗游戏",
-      "publisher": "Capcom",
-      "tags": [
-        "中文"
-      ],
-      "download_url": "0191%E4%B9%9D%E4%BA%BA%E8%A1%97%E9%9C%B8%28%E4%B8%AD%E6%96%87%29.nes",
-      "file_size": 655376,
-      "sha256": "7a91dd8b2a2b404e3c06ce8a1e3cd885de822ab5d63178bad04b9da107792327",
-      "mapper": 91,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/9f0d064f7c3c8eabb69865ae.png"
-    },
-    {
-      "name": "六人街霸 中文版",
-      "genre": "格斗游戏",
-      "publisher": "Capcom",
-      "download_url": "0192%E5%85%AD%E4%BA%BA%E8%A1%97%E9%9C%B8%20%E4%B8%AD%E6%96%87%E7%89%88.nes",
-      "file_size": 262160,
-      "sha256": "d6a843a4d158079c6d5fc9afcb63545acbdc918500576a0b01461394ed83beeb",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/07aab17fce9745e9a963b248.png"
     },
     {
       "name": "筋肉人摔角大赛",
@@ -2684,16 +2595,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/39471a754dadd6c4749ec051.png"
     },
     {
-      "name": "越野摩托 加强版",
-      "genre": "赛车游戏",
-      "publisher": "任天堂",
-      "download_url": "0250%E8%B6%8A%E9%87%8E%E6%91%A9%E6%89%98%20%E5%8A%A0%E5%BC%BA%E7%89%88.nes",
-      "file_size": 24592,
-      "sha256": "33ef4964db6cb948c47c2a9d96f8fb1e201ea37cbaf88bfafb8381b99e78a299",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/39471a754dadd6c4749ec051.png"
-    },
-    {
       "name": "第一滴血",
       "genre": "动作游戏",
       "publisher": "Acclaim",
@@ -2747,16 +2648,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/be06db65bbf842b31b0e959f.png"
     },
     {
-      "name": "西游记二代天上界的魔神",
-      "genre": "动作游戏",
-      "publisher": "Tecmo",
-      "download_url": "0257%E8%A5%BF%E6%B8%B8%E8%AE%B0%E4%BA%8C%E4%BB%A3%E5%A4%A9%E4%B8%8A%E7%95%8C%E7%9A%84%E9%AD%94%E7%A5%9E.nes",
-      "file_size": 262160,
-      "sha256": "50b240a3d75af5e2f9efa918f7bb6f3c81d71a7f8932276049a63945a6abffea",
-      "mapper": 18,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/be06db65bbf842b31b0e959f.png"
-    },
-    {
       "name": "元祖西游记",
       "genre": "动作游戏",
       "publisher": "Tecmo",
@@ -2788,26 +2679,6 @@
       "sha256": "4b76d3e61df2475b7de828432fbd19abbb269e31af712861c02e5f00c507c55e",
       "mapper": 3,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/549899681005e98123037892.png"
-    },
-    {
-      "name": "老虎直升机不死",
-      "genre": "射击游戏",
-      "publisher": "Taito",
-      "download_url": "0261%E8%80%81%E8%99%8E%E7%9B%B4%E5%8D%87%E6%9C%BA%E4%B8%8D%E6%AD%BB.nes",
-      "file_size": 65552,
-      "sha256": "4b76d3e61df2475b7de828432fbd19abbb269e31af712861c02e5f00c507c55e",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/549899681005e98123037892.png"
-    },
-    {
-      "name": "挖金者1（淘金者）",
-      "genre": "益智游戏",
-      "publisher": "Hudson Soft",
-      "download_url": "0262%E6%8C%96%E9%87%91%E8%80%851%EF%BC%88%E6%B7%98%E9%87%91%E8%80%85%EF%BC%89.nes",
-      "file_size": 24592,
-      "sha256": "f8d268e2f4791c09444437a657538898f4dcc982e303bd9bc8ab6175bbc4cc94",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a669d625184bfd0fe305a7fa.png"
     },
     {
       "name": "挖金子2（淘金者）",
@@ -2928,16 +2799,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6363be3805ed85dbb2800b96.png"
     },
     {
-      "name": "炸弹超人",
-      "genre": "益智游戏",
-      "publisher": "Hudson Soft",
-      "download_url": "0275%E7%82%B8%E5%BC%B9%E8%B6%85%E4%BA%BA.nes",
-      "file_size": 24592,
-      "sha256": "0b5d24ccf0335b5f70a02fd162b20fa3a6defb83408f37a8701de83d5fcf2c9a",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/97da3308ebfc6ca16648e5d3.png"
-    },
-    {
       "name": "炸弹超人2",
       "genre": "益智游戏",
       "publisher": "Hudson Soft",
@@ -3005,19 +2866,6 @@
       "sha256": "07a16e83dc16934e0a678ae868fe8c863a56bfaaf1f17c28925cc1088a6fadbd",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/81c94d112ed9bdc7c9a8520a.png"
-    },
-    {
-      "name": "恐龙战队2(金刚战士2)",
-      "genre": "动作游戏",
-      "publisher": "Bandai",
-      "tags": [
-        "金刚战士2"
-      ],
-      "download_url": "0283%E6%81%90%E9%BE%99%E6%88%98%E9%98%9F2%28%E9%87%91%E5%88%9A%E6%88%98%E5%A3%AB2%29.nes",
-      "file_size": 262160,
-      "sha256": "72c39b1b4b58d6fe94635eed20153c2c48ff4f9bcccaf5ba07a449289e12f9c0",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d4382caead08af8be39ea0ad.png"
     },
     {
       "name": "猫和老鼠",
@@ -3487,29 +3335,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8401a45ded83947b432fd480.png"
     },
     {
-      "name": "新人类无敌版本",
-      "genre": "动作游戏",
-      "publisher": "Tecmo",
-      "download_url": "0358%E6%96%B0%E4%BA%BA%E7%B1%BB%E6%97%A0%E6%95%8C%E7%89%88%E6%9C%AC.nes",
-      "file_size": 65552,
-      "sha256": "29e1c6c407d730638386a75ea9bea184eddfa99d7f7d81ae35366b172fc38c73",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8401a45ded83947b432fd480.png"
-    },
-    {
-      "name": "新人类无数命 (J)",
-      "genre": "动作游戏",
-      "publisher": "Tecmo",
-      "tags": [
-        "J"
-      ],
-      "download_url": "0359%E6%96%B0%E4%BA%BA%E7%B1%BB%E6%97%A0%E6%95%B0%E5%91%BD%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "29e1c6c407d730638386a75ea9bea184eddfa99d7f7d81ae35366b172fc38c73",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8401a45ded83947b432fd480.png"
-    },
-    {
       "name": "公路追逐赛",
       "genre": "赛车游戏",
       "publisher": "任天堂",
@@ -3809,16 +3634,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/00c5394403c54398f388b2b8.png"
     },
     {
-      "name": "脱狱武器版",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "0420%E8%84%B1%E7%8B%B1%E6%AD%A6%E5%99%A8%E7%89%88.nes",
-      "file_size": 262160,
-      "sha256": "39f187c2f1747a7733fdeee411a04b57d2c7da872897a639e55e4fcbe5b2b90e",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/27eab17858b61a187e094acd.png"
-    },
-    {
       "name": "摩登原始人",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -4110,62 +3925,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8992cdfdd6509912cb196e0f.png"
     },
     {
-      "name": "成龙踢馆(J)",
-      "genre": "格斗游戏",
-      "publisher": "Data East",
-      "tags": [
-        "J"
-      ],
-      "download_url": "0461%E6%88%90%E9%BE%99%E8%B8%A2%E9%A6%86%28J%29.nes",
-      "file_size": 40976,
-      "sha256": "8c5f19551d0ea722828e6c3765293f9f4e00201ca902bde9da55479af21aba52",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d624d59bb46bf4db013423d1.png"
-    },
-    {
-      "name": "成龙踢馆1代无限命",
-      "genre": "格斗游戏",
-      "publisher": "Data East",
-      "download_url": "0462%E6%88%90%E9%BE%99%E8%B8%A2%E9%A6%861%E4%BB%A3%E6%97%A0%E9%99%90%E5%91%BD.nes",
-      "file_size": 40976,
-      "sha256": "94cc841364fe925f1291571c658401d9a920065a9a9c87fdadbdfb0ba8565681",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d624d59bb46bf4db013423d1.png"
-    },
-    {
-      "name": "成龙踢馆2(J)",
-      "genre": "格斗游戏",
-      "publisher": "Data East",
-      "tags": [
-        "J"
-      ],
-      "download_url": "0463%E6%88%90%E9%BE%99%E8%B8%A2%E9%A6%862%28J%29.nes",
-      "file_size": 786464,
-      "sha256": "5964892162040584ba7a138d0c5e06ff5537f743ac85925e8f1e6f98bed723e0",
-      "mapper": 17,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/9ba5bd5b474e904f353aa6a8.png"
-    },
-    {
-      "name": "成龙踢馆2代无敌模式",
-      "genre": "格斗游戏",
-      "publisher": "Data East",
-      "download_url": "0464%E6%88%90%E9%BE%99%E8%B8%A2%E9%A6%862%E4%BB%A3%E6%97%A0%E6%95%8C%E6%A8%A1%E5%BC%8F.nes",
-      "file_size": 786464,
-      "sha256": "44b637a52c431db17bb913cb269c6e78da9492855f05b0fefe8f3b4c965df820",
-      "mapper": 17,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/9ba5bd5b474e904f353aa6a8.png"
-    },
-    {
-      "name": "地下冒险",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "0465%E5%9C%B0%E4%B8%8B%E5%86%92%E9%99%A9.nes",
-      "file_size": 40976,
-      "sha256": "5b5b8bb2ce56461aa3766ed5e954db20bba345be1a1449ccd918a7ec04c5fca1",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/fbc32804425053e63ac55772.png"
-    },
-    {
       "name": "地下冒险2-勇者挑战",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -4184,16 +3943,6 @@
       "sha256": "690c46ee7a0947e3a473028a267820b5d0babe0c00b43bbb6469816772beb09b",
       "mapper": 0,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6c1794a5f532a8f53475b616.png"
-    },
-    {
-      "name": "红巾特工队",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "0471%E7%BA%A2%E5%B7%BE%E7%89%B9%E5%B7%A5%E9%98%9F.nes",
-      "file_size": 24592,
-      "sha256": "71808451e5ae6b68f603a23325810ca5f07ae447e0b48f4f91bdcc449fa2fb97",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/724ea0cbe15fa141734d4015.png"
     },
     {
       "name": "加纳战机无敌版",
@@ -4342,16 +4091,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e70d4c9f3fde0b707d75981f.png"
     },
     {
-      "name": "打气球  无敌版",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "145.%E6%89%93%E6%B0%94%E7%90%83%20%20%E6%97%A0%E6%95%8C%E7%89%88.nes",
-      "file_size": 24592,
-      "sha256": "31f1ea5545b3063f643719cd11f03ad6ee373fd5d7fdd6586540dc472051756e",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/61d7700206d066a8090b2666.png"
-    },
-    {
       "name": "火焰纹章1超级版本",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -4421,20 +4160,6 @@
       "mapper": 1
     },
     {
-      "name": "16 Mahjang (need correct title)(Unl)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "need correct title",
-        "Unl"
-      ],
-      "download_url": "16%20Mahjang%20%28need%20correct%20title%29%28Unl%29.nes",
-      "file_size": 49168,
-      "sha256": "cdf51be37c97a37affda48f7bfac19a2bde1f67f151de024d3775593e24d9d4f",
-      "mapper": 113,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8af72b9bc470ce2c2577d27b.png"
-    },
-    {
       "name": "马利3调宝版",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -4463,16 +4188,6 @@
       "sha256": "95d5bfb27511c2a9725a7f9b1c8cb6e0636502b968e1aaded68175ba818cb1b2",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/af4eb695e390fe631b205121.png"
-    },
-    {
-      "name": "怒 3 无敌版",
-      "genre": "射击游戏",
-      "publisher": "SNK",
-      "download_url": "167.%E6%80%92%203%20%E6%97%A0%E6%95%8C%E7%89%88.nes",
-      "file_size": 786464,
-      "sha256": "920e8ce2b04f766a0a7e469733dc234adbe79f148834396f2ebfb4f2b4ddc6b0",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a3fd571532191d0c47f75479.png"
     },
     {
       "name": "女神转生超级版",
@@ -4533,26 +4248,6 @@
       "sha256": "12a9c18ebf66851a267fd40636ea15348f815b1c8a957948362dc37e501a1892",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/16c6c8530fdedb224eb1f12f.png"
-    },
-    {
-      "name": "越野摩托 加强版",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "182.%E8%B6%8A%E9%87%8E%E6%91%A9%E6%89%98%20%E5%8A%A0%E5%BC%BA%E7%89%88.nes",
-      "file_size": 24592,
-      "sha256": "33ef4964db6cb948c47c2a9d96f8fb1e201ea37cbaf88bfafb8381b99e78a299",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/39471a754dadd6c4749ec051.png"
-    },
-    {
-      "name": "翼人无限命",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "184.%E7%BF%BC%E4%BA%BA%E6%97%A0%E9%99%90%E5%91%BD.nes",
-      "file_size": 131216,
-      "sha256": "00fe5068044ed5f8c43bfe40ffaa652041a9f75367c1fd97b7d2dbdc3e9e6275",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c35db3824f078201ffe670f3.png"
     },
     {
       "name": "追捕无限加速",
@@ -4743,19 +4438,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/77f58a7b752437ccdbb4902d.png"
     },
     {
-      "name": "唐老鸭梦冒险(血时间命无限)",
-      "genre": "平台游戏",
-      "publisher": "Capcom",
-      "tags": [
-        "血时间命无限"
-      ],
-      "download_url": "232.%E5%94%90%E8%80%81%E9%B8%AD%E6%A2%A6%E5%86%92%E9%99%A9%28%E8%A1%80%E6%97%B6%E9%97%B4%E5%91%BD%E6%97%A0%E9%99%90%29.nes",
-      "file_size": 131088,
-      "sha256": "d3ee0404f1a997226ddde0cf9479b0457327a6401c5f3c20a4c20aa59947b31a",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/5afe322cbe4821e90c4962f8.png"
-    },
-    {
       "name": "蒙面人复仇(无限生命,无限体力,无限时间)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -4817,16 +4499,6 @@
       "download_url": "261.%E8%B6%85%E7%BA%A7%E9%97%B4%E8%B0%8D%E7%8C%8E%E4%BA%BA%28%E6%97%A0%E9%99%90%E5%91%BD%E3%80%81%E6%9C%80%E5%A4%A7%E4%BD%93%E5%8A%9B%E3%80%81%E6%AD%BB%E4%BA%A1%E4%B8%8D%E5%AF%BC%E8%87%B4%E9%99%8D%E7%BA%A7%E3%80%81%E5%89%AF%E6%AD%A6%E5%99%A8%E6%97%A0%E9%99%90%E4%BD%BF%E7%94%A8%29.nes",
       "file_size": 262160,
       "sha256": "aeadc51200f026950741352bc6217cd4e3996575ceec4724da8571e5a8612ec9",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1e882a787bfe9a3660f5a897.png"
-    },
-    {
-      "name": "超级间谍猎人 无敌模式",
-      "genre": "射击游戏",
-      "publisher": "Sunsoft",
-      "download_url": "262.%E8%B6%85%E7%BA%A7%E9%97%B4%E8%B0%8D%E7%8C%8E%E4%BA%BA%20%E6%97%A0%E6%95%8C%E6%A8%A1%E5%BC%8F.nes",
-      "file_size": 262160,
-      "sha256": "e697d44fe2bcf1279707e687636d09145d0798426120002e719b2c22a27f32b6",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1e882a787bfe9a3660f5a897.png"
     },
@@ -4896,19 +4568,6 @@
       "mapper": 1
     },
     {
-      "name": "火炮 (无限命、无限时、无限子弹、无限手雷)",
-      "genre": "射击游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "无限命、无限时、无限子弹、无限手雷"
-      ],
-      "download_url": "272.%E7%81%AB%E7%82%AE%20%28%E6%97%A0%E9%99%90%E5%91%BD%E3%80%81%E6%97%A0%E9%99%90%E6%97%B6%E3%80%81%E6%97%A0%E9%99%90%E5%AD%90%E5%BC%B9%E3%80%81%E6%97%A0%E9%99%90%E6%89%8B%E9%9B%B7%29.nes",
-      "file_size": 262160,
-      "sha256": "04f599fa5b16f2f3faa94f962969af1aad6ce7cae1f0bf14e4e40fd7c2a62e79",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/424fbbaf86ed8466b02916ef.png"
-    },
-    {
       "name": "机器人战争(无限命、最强火力、最强体力)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -4968,16 +4627,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/aef7bf67fb912633811befc5.png"
     },
     {
-      "name": "街头战士 无敌模式",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "279.%E8%A1%97%E5%A4%B4%E6%88%98%E5%A3%AB%20%E6%97%A0%E6%95%8C%E6%A8%A1%E5%BC%8F.nes",
-      "file_size": 262160,
-      "sha256": "cd0b4600f07202168925ed338e9b0ce8c9abe6705e7261ce2e21862afb09378b",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/aef7bf67fb912633811befc5.png"
-    },
-    {
       "name": "罗宾汉无敌模式",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -4988,16 +4637,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d80ec59c3ec93deddf6d5b99.png"
     },
     {
-      "name": "摩登原始人1代无敌模式",
-      "genre": "平台游戏",
-      "publisher": "Ocean",
-      "download_url": "281.%E6%91%A9%E7%99%BB%E5%8E%9F%E5%A7%8B%E4%BA%BA1%E4%BB%A3%E6%97%A0%E6%95%8C%E6%A8%A1%E5%BC%8F.nes",
-      "file_size": 393232,
-      "sha256": "f1fee8969d9624c24f551860559c47a820dbf70785f38d5e926507e98be588eb",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/05630e2842f11a404fc7be76.png"
-    },
-    {
       "name": "魔界村无敌模式",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -5006,29 +4645,6 @@
       "sha256": "b1b45a54bc195896e7b461cb7d77f7b208e5239ae3996264fc41424496853c10",
       "mapper": 2,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/2feb34fccb5b05fe548d87be.png"
-    },
-    {
-      "name": "唐老鸭2 无敌模式",
-      "genre": "平台游戏",
-      "publisher": "Capcom",
-      "download_url": "288.%E5%94%90%E8%80%81%E9%B8%AD2%20%E6%97%A0%E6%95%8C%E6%A8%A1%E5%BC%8F.nes",
-      "file_size": 131088,
-      "sha256": "86ff9e8c99ac5a14f4b8c3d95207ba4d14c4b71ba1cf78646c346339aca70933",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/fe7bf8cfc9ae9e729ba90ff7.png"
-    },
-    {
-      "name": "西游记1 (金箍棒、无限金钱、无限瓶子)",
-      "genre": "动作游戏",
-      "publisher": "Tecmo",
-      "tags": [
-        "金箍棒、无限金钱、无限瓶子"
-      ],
-      "download_url": "290.%E8%A5%BF%E6%B8%B8%E8%AE%B01%20%28%E9%87%91%E7%AE%8D%E6%A3%92%E3%80%81%E6%97%A0%E9%99%90%E9%87%91%E9%92%B1%E3%80%81%E6%97%A0%E9%99%90%E7%93%B6%E5%AD%90%29.nes",
-      "file_size": 131088,
-      "sha256": "9fa7d15c6cc2c0f420664b315e8998a798c5224e9f18ee1544c4c2fe3aea01d1",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/034f887439e05d8f75bb38ef.png"
     },
     {
       "name": "宇宙巡航机1(无限命、死亡后保留部分装备、快速升级、加强护盾)",
@@ -5135,15 +4751,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d46e975acc71ac55a582ca7b.png"
     },
     {
-      "name": "71.加纳战机无敌版",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "71.%E5%8A%A0%E7%BA%B3%E6%88%98%E6%9C%BA%E6%97%A0%E6%95%8C%E7%89%88.nes",
-      "file_size": 262160,
-      "sha256": "4270f432574223291dee7a24bd2bdb5f423b5b705bddc90d88b9ca5df2e127c5",
-      "mapper": 4
-    },
-    {
       "name": "75.龙魂无敌版",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -5162,16 +4769,6 @@
       "sha256": "d409e770e8eef5eb433f25fd6d2352a86751d8eb3ebbd364f9c77c2a914a2525",
       "mapper": 2,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/dd2cc7203dfdd8bda0a6a621.png"
-    },
-    {
-      "name": "82.马里奥3无敌熊版",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "82.%E9%A9%AC%E9%87%8C%E5%A5%A53%E6%97%A0%E6%95%8C%E7%86%8A%E7%89%88.nes",
-      "file_size": 393232,
-      "sha256": "a7035994b52443957c789366ec743f4a90ca19a3ce6aa918a2428c3158224eb6",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1d877ede8682d98a8f7d3688.png"
     },
     {
       "name": "89.嘉蒂外传无敌",
@@ -5317,19 +4914,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3787eed190e4fcaf3bfe3d2f.png"
     },
     {
-      "name": "AD&D Pool of Radiance (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "AD%26D%20Pool%20of%20Radiance%20%28J%29.nes",
-      "file_size": 1179680,
-      "sha256": "908ed08c79e70093bd297433ff4841ef8b613778820c2966a3ad8be66fad7d25",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1ca45de6143f53c69d7aca39.png"
-    },
-    {
       "name": "Adventures of Captain Comic, The (U)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -5421,48 +5005,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3453743f31be42c076e5a96e.png"
     },
     {
-      "name": "Aladdin (E) [p][hM04]",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "E",
-        "p",
-        "hM04"
-      ],
-      "download_url": "Aladdin%20%28E%29%20%5Bp%5D%5BhM04%5D.nes",
-      "file_size": 524304,
-      "sha256": "8aa98bb5ae6a8678309b6f9c47bd8506651a0cb102f4c8fc0798d5818b9167ed",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/89c3f66f000f813df6713fc5.png"
-    },
-    {
-      "name": "Aladdin2",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "Aladdin2.nes",
-      "file_size": 393232,
-      "sha256": "345e005f8043a4ab51817ab4540095e793d26c7ea9d8fbf8fa22c53e1064c99a",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a4b4e882eb664c5a56fa2c99.png"
-    },
-    {
-      "name": "Aladdin3",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "Aladdin3.nes",
-      "file_size": 65552,
-      "sha256": "e4f0c5885cc70b2401a22a711404ec1ab911e39b3bca7794eb542ba8e0557210",
-      "mapper": 41,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/0373eb3920ec957cc009129c.png"
-    },
-    {
-      "name": "Alien 3 (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Alien%203%20%28U%29.nes",
+      "name": "异形3",
+      "genre": "动作游戏",
+      "publisher": "20th Century Fox",
+      "download_url": "%E5%BC%82%E5%BD%A23.nes",
       "file_size": 262160,
       "sha256": "5c9ae2a6a6304a7d28a7461a0370b68dfe4d3d1a812f6e47eb89a7c0dcc99240",
       "mapper": 4,
@@ -6234,10 +5780,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a00df8ac8891cfc6ce488aba.png"
     },
     {
-      "name": "BeautyandtheBeast",
+      "name": "美女与野兽",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "download_url": "BeautyandtheBeast.nes",
+      "download_url": "%E7%BE%8E%E5%A5%B3%E4%B8%8E%E9%87%8E%E5%85%BD.nes",
       "file_size": 393232,
       "sha256": "e161b8badf2ab975ba455f7caddbd2d79f4a2ae3b8063b1b0830681b58d98b0f",
       "mapper": 4,
@@ -6379,20 +5925,6 @@
       "sha256": "eb43ceb58859a660a45bdda5357a878174bfb60543f455bb525ae62792d7c885",
       "mapper": 0,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e442d4aec4a7ed93bfa59c10.png"
-    },
-    {
-      "name": "Bingo 75 (Sachen) (Unl)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "Sachen",
-        "Unl"
-      ],
-      "download_url": "Bingo%2075%20%28Sachen%29%20%28Unl%29.nes",
-      "file_size": 65552,
-      "sha256": "ddef2da1ceb0084ebde348d6de2aa8601185433c2b0c111e74c5f319fedc3071",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/448031a3df88ed7c150daf8c.png"
     },
     {
       "name": "Bio Miracle Bokutte Upa (J)",
@@ -6551,16 +6083,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/42365f0f8524467111dfe4a7.png"
     },
     {
-      "name": "Boogerman",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "Boogerman.nes",
-      "file_size": 524304,
-      "sha256": "466d04d514d03b7276dd00574e8f2fcaeef0ed7127f4140470933be148461639",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/b4b7450f2c81fa770d342f49.png"
-    },
-    {
       "name": "Boulder Dash (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -6626,19 +6148,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/500a177408b46b73a4c29930.png"
     },
     {
-      "name": "Buggy Popper (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Buggy%20Popper%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "cca8f3a605eaa4fbc41b30a696425f486a766311abb9246b11739294b6079754",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ad1e479a3cafc2a74dd8f3b7.png"
-    },
-    {
       "name": "Burger Time (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -6689,19 +6198,6 @@
       "sha256": "969bc4fdce58f079ee0de148d7b52d46005ced35cfd0dcf73443bd1726579e95",
       "mapper": 33,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/715e060841241752da272f01.png"
-    },
-    {
-      "name": "Captain Silver (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Captain%20Silver%20%28J%29.nes",
-      "file_size": 786464,
-      "sha256": "c69d0384238978a688afe1a6c20498b7aadc451424b04a1aeea1403e714ddc03",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3b0ec4140c46c80bc833c7da.png"
     },
     {
       "name": "Casino Derby (J)",
@@ -6756,19 +6252,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/b9b6ccb503a45bdac286d78a.png"
     },
     {
-      "name": "Cattou Ninden Teyandee (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Cattou%20Ninden%20Teyandee%20%28J%29.nes",
-      "file_size": 786464,
-      "sha256": "ae7f0fdf55ff0b6b7085e551fa6f057e58d61fad5f7b6500dd042d9caf1c25b9",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7cc46dd9bcbe1939d680cfdd.png"
-    },
-    {
       "name": "Cecathlon (C)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -6808,19 +6291,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d49bc0c51e3b2f9c00c87021.png"
     },
     {
-      "name": "Championship Bowling (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Championship%20Bowling%20%28J%29.nes",
-      "file_size": 589856,
-      "sha256": "df57748c794da7e0ad4083f94c0e14069cd8c8d140578321ef48c3e2ba6d756f",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/4626a98df0affce4935fe106.png"
-    },
-    {
       "name": "Championship Pool (U)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -6832,19 +6302,6 @@
       "sha256": "2707303df6c360f64c8e56a558e32ca074c5148bfba6964799f8eb8811ae1c3e",
       "mapper": 2,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a9426be9f6c1dca5a42f7c7a.png"
-    },
-    {
-      "name": "Chessmaster, The (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Chessmaster%2C%20The%20%28U%29.nes",
-      "file_size": 163856,
-      "sha256": "be9647100e71379979c7606e5dda3e38d8f962c3e9a5d51d87d98c8a3f9f1a9b",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/b7f17c30a1eccd14c614c907.png"
     },
     {
       "name": "Chester Field (J)",
@@ -7269,19 +6726,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/51575b553073b20e0a19c97f.png"
     },
     {
-      "name": "Daiva - Imperial of Nirsartia (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Daiva%20-%20Imperial%20of%20Nirsartia%20%28J%29.nes",
-      "file_size": 131088,
-      "sha256": "35c781a52bb4817689a450d63702840d5011bff67520aaf6092940ddea18aa15",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8d25d61105f9ac3cab6aee13.png"
-    },
-    {
       "name": "Danny Sullivan's Indy Heat (U)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -7347,30 +6791,14 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3a6ba3e282572604c4f46c6d.png"
     },
     {
-      "name": "Datach Dragon Ball Z - Gekitou Tenkaichi Budou Kai (J)",
+      "name": "龙珠Z天下第一比武大会",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Datach%20Dragon%20Ball%20Z%20-%20Gekitou%20Tenkaichi%20Budou%20Kai%20%28J%29.nes",
+      "download_url": "%E9%BE%99%E7%8F%A0Z%E5%A4%A9%E4%B8%8B%E7%AC%AC%E4%B8%80%E6%AF%94%E6%AD%A6%E5%A4%A7%E4%BC%9A.nes",
       "file_size": 262160,
       "sha256": "4c04158f659346b8873e47d898d1af6103849be068d8cb5e9064dbc3d5d3acd0",
       "mapper": 16,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/604a2322e1874ae45f8ecc24.png"
-    },
-    {
-      "name": "Datach J League - Super Top Players (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Datach%20J%20League%20-%20Super%20Top%20Players%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "c31c89eedb5f1098403bc343a37d81f05cb05ffb13c03ad3a7353a7af2bde61a",
-      "mapper": 16,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8546f47ddf0f4a54bfe0ed79.png"
     },
     {
       "name": "Datach Ultraman Kurabu (J)",
@@ -7408,10 +6836,10 @@
       "mapper": 15
     },
     {
-      "name": "DBZ3",
+      "name": "龙珠Z3",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "download_url": "DBZ3.nes",
+      "download_url": "%E9%BE%99%E7%8F%A0Z3.nes",
       "file_size": 524304,
       "sha256": "03289e2dddefea61415fa80949892896cdb0f4224afd4a125e426900ced14351",
       "mapper": 17,
@@ -7784,19 +7212,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/5192d2f9f35c59635884ad26.png"
     },
     {
-      "name": "Dr Mario (C)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "C"
-      ],
-      "download_url": "Dr%20Mario%20%28C%29.nes",
-      "file_size": 65552,
-      "sha256": "c272ed5cf4eb70a5f84506e8f6c7124901f7585d3ba9feb6118e08907da172d1",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6b150426675db9a6c564cd2c.png"
-    },
-    {
       "name": "Dragon Ball - Shen Ron No Nazo (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -7992,16 +7407,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1b6496fab0c6f63cb0e2e277.png"
     },
     {
-      "name": "dragonkiller",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "dragonkiller.nes",
-      "file_size": 196624,
-      "sha256": "709b3542fab21df192f13528427b235b419c08abb0c7e1d2b04735d70040313a",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d07abcfc0be636c305af484f.png"
-    },
-    {
       "name": "dragonkiller2",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -8096,19 +7501,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/db895592d48ca335115905f1.png"
     },
     {
-      "name": "Duck Tales 2 (J)",
-      "genre": "平台游戏",
-      "publisher": "Capcom",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Duck%20Tales%202%20%28J%29.nes",
-      "file_size": 131088,
-      "sha256": "4b3437c6da3c0226786c7bf522e2898fd2fac410d72fb1cfd54503356a0785d0",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/fe7bf8cfc9ae9e729ba90ff7.png"
-    },
-    {
       "name": "duck",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -8145,39 +7537,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d49f92fa4b69d9b053d5cca8.png"
     },
     {
-      "name": "Dynamite Batman (J)",
-      "genre": "动作游戏",
-      "publisher": "Sunsoft",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Dynamite%20Batman%20%28J%29.nes",
-      "file_size": 393232,
-      "sha256": "59bdc5140c1cfd6577d489f5a092527edf80940ea23cdb506e8a7cd7d83dc1a6",
-      "mapper": 17,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/9469588579e81b209cc3fa5d.png"
-    },
-    {
-      "name": "Dynamite Bowl (J)",
+      "name": "学习卡",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Dynamite%20Bowl%20%28J%29.nes",
-      "file_size": 589856,
-      "sha256": "918da85fabed10ba3aaee98cbf96e509319bdab63c80fff8b0748a62ce1ff9de",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a4e82633b95e6ae5d5cb783b.png"
-    },
-    {
-      "name": "Edu (C)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "C"
-      ],
-      "download_url": "Edu%20%28C%29.nes",
+      "download_url": "%E5%AD%A6%E4%B9%A0%E5%8D%A1.nes",
       "file_size": 524304,
       "sha256": "66e12c5b9a38dd742ded605fd83eb4b4af1facf997eab29d8fa30ecaaf7b3e14",
       "mapper": 241
@@ -8299,13 +7662,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/b66e2d512ea42dcd643fa224.png"
     },
     {
-      "name": "Excitebike (JU)",
-      "genre": "赛车游戏",
+      "name": "越野机车",
+      "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "JU"
-      ],
-      "download_url": "Excitebike%20%28JU%29.nes",
+      "download_url": "%E8%B6%8A%E9%87%8E%E6%9C%BA%E8%BD%A6.nes",
       "file_size": 24592,
       "sha256": "103c19dad4b3db3c3cca935bae1cfe4ee025a3b927f32f0eeef11efc232362a4",
       "mapper": 64,
@@ -8531,32 +7891,6 @@
       "sha256": "45740078a90992dad5364255c5c9f9cb233c136439fc6de06242db74b4e79a6c",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/521ccdbe05fd19527ad49c81.png"
-    },
-    {
-      "name": "Family Mahjong (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Family%20Mahjong%20%28J%29.nes",
-      "file_size": 196624,
-      "sha256": "3f75dee1968d0dd172106378407db24ba979ee0fd93cc15ba6013d210523ae40",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c6b769468001090ddcd98458.png"
-    },
-    {
-      "name": "Family Mahjong 2 - Shanghai E No Michi (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Family%20Mahjong%202%20-%20Shanghai%20E%20No%20Michi%20%28J%29.nes",
-      "file_size": 196624,
-      "sha256": "19d44cee94c6ebcfc82d40043c7255bfa1da7ab14c9f08df4b552049a41c3c8f",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/858515ed2755c09394c148d0.png"
     },
     {
       "name": "Family Pinball (J)",
@@ -9099,32 +8433,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/274765414c1fae802facdb28.png"
     },
     {
-      "name": "Flintstones - The Rescue of Dino & Hoppy, The (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Flintstones%20-%20The%20Rescue%20of%20Dino%20%26%20Hoppy%2C%20The%20%28J%29.nes",
-      "file_size": 393232,
-      "sha256": "dc91047b01232dd0608eb00e517da7ff43c96622773b7b9621848a57e3fbd5d6",
-      "mapper": 33,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/05630e2842f11a404fc7be76.png"
-    },
-    {
-      "name": "Flintstones 2 - The Surprise at Dinosaur Peak!, The (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Flintstones%202%20-%20The%20Surprise%20at%20Dinosaur%20Peak%21%2C%20The%20%28U%29.nes",
-      "file_size": 393232,
-      "sha256": "707f6affd38d066519b3b81de27277980fba053e100d17e6485ab092f9da7189",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/f7df27f3f56ab0c0d63a3c08.png"
-    },
-    {
       "name": "flower",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -9133,29 +8441,6 @@
       "sha256": "386be1030636dd91f1951391e58162647aa72a3bf3483ded59e88597952fd042",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e6d214db5fcb660652d0703d.png"
-    },
-    {
-      "name": "fly",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "fly.nes",
-      "file_size": 40976,
-      "sha256": "0661077da5c6654dcf9f553c788ff11749681acaef6aef728a96aeffd839723b",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8067deee8745510c34875f6f.png"
-    },
-    {
-      "name": "Flying Hero (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Flying%20Hero%20%28J%29.nes",
-      "file_size": 131088,
-      "sha256": "274f2a9d77bf19061c2a21040e20a23a8a04a5a3f2916907d108ad1896a1fc44",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/4a3150715c13b62d9469ceab.png"
     },
     {
       "name": "Flying Warriors (U)",
@@ -9272,19 +8557,6 @@
       "sha256": "28ffbd13ede20bd44427c72f6f9c1ef27edcaa25dab0accfa57d0283c41e411e",
       "mapper": 0,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/daca958a683ad89d68d03991.png"
-    },
-    {
-      "name": "Gambler Jiko Chuushin Ha - Maajan Game (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Gambler%20Jiko%20Chuushin%20Ha%20-%20Maajan%20Game%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "6d827939a53e5c0cc21238feb4e6fa223bca7630df694c3af248a21d9f61739b",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/624f3e9d934c2e370d17fb33.png"
     },
     {
       "name": "Gambler Jiko Chuushin Ha 2 (J)",
@@ -9404,13 +8676,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ca89abf351b3a05491ad9f5e.png"
     },
     {
-      "name": "Gegege No Kitarou - Youkai Daimakyou (J)",
+      "name": "妖怪大魔境",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Gegege%20No%20Kitarou%20-%20Youkai%20Daimakyou%20%28J%29.nes",
+      "download_url": "%E5%A6%96%E6%80%AA%E5%A4%A7%E9%AD%94%E5%A2%83.nes",
       "file_size": 589856,
       "sha256": "925dcdf8cff07135cf27c569e0be3c89088fa1311ce1f4762d7c79aae0b281d9",
       "mapper": 3,
@@ -9623,32 +8892,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/49da766e2bb436bf4456871c.png"
     },
     {
-      "name": "Golf '92, The (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Golf%20%2792%2C%20The%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "0d414f36b06258cb3822cb7bb5c48f2ddfae9503311019c7d29e4b1a70ee7085",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1c571627c678e9a0266f09b9.png"
-    },
-    {
-      "name": "Golf Grand Slam (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Golf%20Grand%20Slam%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "9f491a20a29f5e60a114d2597c51d3e3d670f1edeb2b6aab418caf5b16a036d7",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/2cda5d79240156caa3c8d4b8.png"
-    },
-    {
       "name": "golf",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -9772,19 +9015,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/424fbbaf86ed8466b02916ef.png"
     },
     {
-      "name": "Gyrodine (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Gyrodine%20%28J%29.nes",
-      "file_size": 40976,
-      "sha256": "08c0bae6c0ff82513f772b838714a4fb43c2fc614ab8a2b28c74f7a33d19ed6f",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/cf17dd3c18c104f655c2cbaf.png"
-    },
-    {
       "name": "Haja No Fuuin (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -9896,19 +9126,6 @@
       "sha256": "48acd170ba22ac9e75a78cd0d34394a76202e233ab5126a4e204ac0525132fb7",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/9a4e7970789aefd76729677d.png"
-    },
-    {
-      "name": "Hector 87 (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Hector%2087%20%28J%29.nes",
-      "file_size": 655392,
-      "sha256": "5819da7e3afdb65c5eb818e7074342f1db123416520335c4f9ecba643c150a1f",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/cdd4111b489ff7015cac69fa.png"
     },
     {
       "name": "Heisei Tensai Bakabon (J)",
@@ -10119,13 +9336,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ac9c0b3b242cdb5274598667.png"
     },
     {
-      "name": "Hitler No Fukkatsu - Top Secret (J)",
+      "name": "希魔复活",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Hitler%20No%20Fukkatsu%20-%20Top%20Secret%20%28J%29.nes",
+      "download_url": "%E5%B8%8C%E9%AD%94%E5%A4%8D%E6%B4%BB.nes",
       "file_size": 786464,
       "sha256": "c9d450846b18ceabd1bb9347818772b18e4f2544a5785d0c0d6724514318d4b3",
       "mapper": 1,
@@ -10510,19 +9724,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/790fcd8fed6ddfcb39d335b5.png"
     },
     {
-      "name": "Idol Shisen Mahjong (UNL)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "UNL"
-      ],
-      "download_url": "Idol%20Shisen%20Mahjong%20%28UNL%29.nes",
-      "file_size": 98320,
-      "sha256": "07ae0b2334ea4290ac9b6f103632b9fa10d317bca11783f51f7ea694cd773e2a",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/501999c80b3e481e1ffa59ec.png"
-    },
-    {
       "name": "Igo Meikan (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -10694,13 +9895,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/bd888f070007d6b8d5abf3a8.png"
     },
     {
-      "name": "Indiana Jones and the Temple of Doom (U)",
+      "name": "印地安那琼斯-毁灭之庙",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Indiana%20Jones%20and%20the%20Temple%20of%20Doom%20%28U%29.nes",
+      "download_url": "%E5%8D%B0%E5%9C%B0%E5%AE%89%E9%82%A3%E7%90%BC%E6%96%AF-%E6%AF%81%E7%81%AD%E4%B9%8B%E5%BA%99.nes",
       "file_size": 196624,
       "sha256": "0d1c79d9daf4459eafa01ec30656426ec049246aba3ca654b6c64d2d81ab8cd8",
       "mapper": 4,
@@ -10733,13 +9931,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3c6b3fd9312f4411f72f4398.png"
     },
     {
-      "name": "Insector X (J)",
+      "name": "小飞侠",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Insector%20X%20%28J%29.nes",
+      "download_url": "%E5%B0%8F%E9%A3%9E%E4%BE%A0.nes",
       "file_size": 786464,
       "sha256": "f4793f3e6b8e733f8459b4f7ace2636f67388082023f3d45d393cce3b82df6c6",
       "mapper": 33,
@@ -10990,19 +10185,6 @@
       "sha256": "740857631e97010c4d4816164f8333b859dce7b99f3874c46d37196b0b44c44e",
       "mapper": 3,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/f7e136e87e92a5f549dccda8.png"
-    },
-    {
-      "name": "Jongbou (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Jongbou%20%28J%29.nes",
-      "file_size": 655392,
-      "sha256": "3217cd4a0e838885902dc550bdaec60665879dafd9fe629d7230105b3f621263",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a2806cc558231ad8700636c9.png"
     },
     {
       "name": "Jordan Vs Bird - One On One (U)",
@@ -11339,19 +10521,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/2ec44ef58aaccb61d8c864e4.png"
     },
     {
-      "name": "King's Knight (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "King%27s%20Knight%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "eb68289d30e4b19a652539dc313ee0146e950f04964d854da4152c6be8e82388",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/f9f29cf5afea988193415ee1.png"
-    },
-    {
       "name": "King's Quest V (U)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -11382,19 +10551,6 @@
       "file_size": 40976,
       "sha256": "645f99e3504c12327f71c4c6088d53b75e3c9ba3fefc2e5e2a0c862be75ef223",
       "mapper": 3
-    },
-    {
-      "name": "Kinnikuman - Muscle Tag Match (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Kinnikuman%20-%20Muscle%20Tag%20Match%20%28J%29.nes",
-      "file_size": 24592,
-      "sha256": "24615d3a02540551dd4dab1b38081c40407c5d8cad68bfa4fac4afdfa3e2e93e",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/461440231b976a204ce73357.png"
     },
     {
       "name": "Kiteretsu Daihyakka (J)",
@@ -11444,19 +10600,6 @@
       "sha256": "0498c552f672488399ea8f741dc862ae8188367d8486fbf52214255eaf53bd1d",
       "mapper": 187,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/985222721dd25605b9e6a44f.png"
-    },
-    {
-      "name": "Konami Hyper Soccer (E)",
-      "genre": "体育游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "E"
-      ],
-      "download_url": "Konami%20Hyper%20Soccer%20%28E%29.nes",
-      "file_size": 131088,
-      "sha256": "54e8df455f3fc50581c40a686abc1c83ec2d12ab58f0b50ff7ba1a573e242e97",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/32ef36c21254b20b499cd38c.png"
     },
     {
       "name": "konami2",
@@ -11569,19 +10712,6 @@
       "sha256": "2482f02efdd0c7f780a6815688fe219e9bb2d891bf75539905c553e1c3bf88d5",
       "mapper": 2,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/fd58dc1c843da2018f27a8a2.png"
-    },
-    {
-      "name": "Kyouryuu Sentai Juranger (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Kyouryuu%20Sentai%20Juranger%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "ef5176b413c5a7f9ae731b3835d85c580af0e1a7afdbdf1d35b8be3cd313521d",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e16d2ca65b71931ca3f8f2a8.png"
     },
     {
       "name": "Kyuukyoku Harikiri Koushien (J)",
@@ -11846,10 +10976,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/623a0659309057be41cffef0.png"
     },
     {
-      "name": "lyxz",
+      "name": "绿野仙踪",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "download_url": "lyxz.nes",
+      "download_url": "%E7%BB%BF%E9%87%8E%E4%BB%99%E8%B8%AA.nes",
       "file_size": 524304,
       "sha256": "29de033fb8d73f4f04864d773c080198ef9f2a61c448f7990000f1845a9e712d",
       "mapper": 4,
@@ -11863,32 +10993,6 @@
       "file_size": 49168,
       "sha256": "88b4e8099126c02bd182efc077e3f5561b48595ea8b890871ddbcbb9d6402549",
       "mapper": 3
-    },
-    {
-      "name": "Maajan (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Maajan%20%28J%29.nes",
-      "file_size": 24592,
-      "sha256": "d529aa3c90c4d5687330031f818518fb088c153832fa8049d90f2b131892a6a2",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/4cfdea8c201f4b41123e1200.png"
-    },
-    {
-      "name": "Maajan Kurabu - Nagatachou (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Maajan%20Kurabu%20-%20Nagatachou%20%28J%29.nes",
-      "file_size": 1048608,
-      "sha256": "7a072de89098d3505123098c06c381e8077c4483d25416d51e12639b8c8eed76",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/26b32feac4243372871b55e9.png"
     },
     {
       "name": "Magic Candle, The (J)",
@@ -12224,21 +11328,6 @@
       "sha256": "de7426aafc128686064a07705fd0551c1618d6cf6f4e44f803401b96c91cc229",
       "mapper": 32,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8752c7678bf2dc1816a73acc.png"
-    },
-    {
-      "name": "Metal Fighter (Unl) (Joy Van) (Asia)",
-      "genre": "动作游戏",
-      "publisher": "Irem",
-      "tags": [
-        "Unl",
-        "Joy Van",
-        "Asia"
-      ],
-      "download_url": "Metal%20Fighter%20%28Unl%29%20%28Joy%20Van%29%20%28Asia%29.nes",
-      "file_size": 65552,
-      "sha256": "558356fb4137862d68649510f94d97b4f62e850d6d8cdec729b69eec98fe8377",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/645adc2605f808c60ac37c03.png"
     },
     {
       "name": "Metal Gear (J)",
@@ -12663,16 +11752,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3410108e3c5297f5606d1b1f.png"
     },
     {
-      "name": "monsterschool",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "monsterschool.nes",
-      "file_size": 131088,
-      "sha256": "247ece4c36e8187a24ccf0f64c5a3a0d79976dc0ac973ded46d1e505a9369a3f",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/aca5787e5742806d8e157c13.png"
-    },
-    {
       "name": "Moon Crystal (English v1_0)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -12735,10 +11814,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/f4d93e047532d53ed0eaec8d.png"
     },
     {
-      "name": "moshenfashicn",
+      "name": "魔神法师",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "download_url": "moshenfashicn.nes",
+      "download_url": "%E9%AD%94%E7%A5%9E%E6%B3%95%E5%B8%88.nes",
       "file_size": 524304,
       "sha256": "f5f167735e41df75840a583d20392a85d46c5068d2d1e28f3479606ba2554820",
       "mapper": 4
@@ -12816,19 +11895,6 @@
       "sha256": "bab8c203fa7310f3fc071a1a98f4d2b0cc1c30ec403731a0909dad5c938b59e4",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/0698b51d5b51697a6bc6a416.png"
-    },
-    {
-      "name": "Musashi No Ken (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Musashi%20No%20Ken%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "9384fd7e993c8b8b8f30f3564ed3d8ce1f728e5fcfab24036af3d96c54f6d268",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d46e975acc71ac55a582ca7b.png"
     },
     {
       "name": "My Life My Love - Boku No Yume - Watashi No Negai (J)",
@@ -12971,13 +12037,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/57a2eab420104faa71da645f.png"
     },
     {
-      "name": "Ninja Crusaders (J)",
-      "genre": "动作游戏",
-      "publisher": "Tecmo",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Ninja%20Crusaders%20%28J%29.nes",
+      "name": "龙牙",
+      "genre": "平台游戏",
+      "publisher": "任天堂",
+      "download_url": "%E9%BE%99%E7%89%99.nes",
       "file_size": 131088,
       "sha256": "89da2efb6db242ff51c28874b85df88f7bc9337ef16721ac004e3d6a7cfc81a4",
       "mapper": 4,
@@ -13035,19 +12098,6 @@
       "sha256": "0e4346176a1be89b464892e8ad07b86aba199f9f9a4feb551db0520217714ec8",
       "mapper": 0,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/64acf7453e3ce6214152f701.png"
-    },
-    {
-      "name": "Ninja Kun - Ashura No Shou (J)",
-      "genre": "动作游戏",
-      "publisher": "Tecmo",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Ninja%20Kun%20-%20Ashura%20No%20Shou%20%28J%29.nes",
-      "file_size": 131088,
-      "sha256": "8ac9cf6704e945656cdaf5ec58d7195a9a22b31552f3870a3aa08fcf356815a9",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7565704e3ce53d7243f68b02.png"
     },
     {
       "name": "ninja2",
@@ -13115,19 +12165,6 @@
       "sha256": "f9bfe12a119bfe6211c2ed4010280daca2f66f94679ea82cf55ebad9a4810208",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/df254b74aa84e82b24c64fa6.png"
-    },
-    {
-      "name": "Nobunaga no Yabou - Bushou Fuuun Roku (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Nobunaga%20no%20Yabou%20-%20Bushou%20Fuuun%20Roku%20%28J%29.nes",
-      "file_size": 786448,
-      "sha256": "29356ef0b1c9d0f9e6d6a2eb988b0ca15458bfe324ce6b135010d678aea4c1f1",
-      "mapper": 5,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/b7ae238d4db0c7514b6cab1f.png"
     },
     {
       "name": "Nobunaga No Yabou - Sengoku Gunyuuden (J)",
@@ -13439,15 +12476,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/11f11beb684ec08c1e4212ab.png"
     },
     {
-      "name": "padtest",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "padtest.nes",
-      "file_size": 24592,
-      "sha256": "dd64415bfddb17e9c284cdf3f99bb4eb9c468a6ef509cebe8a5f68856ef5fb51",
-      "mapper": 0
-    },
-    {
       "name": "Palamedes 2 - Star Twinkles (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -13495,19 +12523,6 @@
       "sha256": "e3b4f8da2a2296d55f35dc8f75e84696345a0ef94e5413a92e3355f8e0713b6e",
       "mapper": 2,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3deb6b374a0400b8e396e2fb.png"
-    },
-    {
-      "name": "parasol_stars(pal)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "pal"
-      ],
-      "download_url": "parasol_stars%28pal%29.nes",
-      "file_size": 262160,
-      "sha256": "a45905e42d32157ff29f3e51ab9e418bd6b4b956d1f1b66d4b24fdde829528f0",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/0988e4079b0735a3353bbc93.png"
     },
     {
       "name": "Paris-Dakar Rally Special (J)",
@@ -13637,19 +12652,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a1a3db867b0f65f122368e26.png"
     },
     {
-      "name": "Pipe Dream (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Pipe%20Dream%20%28U%29.nes",
-      "file_size": 65552,
-      "sha256": "78ab17980a17b0afab89906df468f65052dbb9c5fc25800b55ed71da1e593888",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/98ac8a2bb0a9b52e57cb4021.png"
-    },
-    {
       "name": "Pirates! (U)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -13712,19 +12714,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/84586420095588159849d3ef.png"
     },
     {
-      "name": "Popeye (JU)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "JU"
-      ],
-      "download_url": "Popeye%20%28JU%29.nes",
-      "file_size": 24592,
-      "sha256": "193ba7a191635aa8085cf146747b17c72bc44564e83022221ebdafe3f30fc5c6",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/028d7f7d102a5f9a415583d3.png"
-    },
-    {
       "name": "Port Test",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -13732,34 +12721,6 @@
       "file_size": 32784,
       "sha256": "72c020701de2c4f79fc559a001c8c276562c38f9df70e7a10023fb9c209118bc",
       "mapper": 0
-    },
-    {
-      "name": "Power Blade (PC10) [!]",
-      "genre": "动作游戏",
-      "publisher": "Taito",
-      "tags": [
-        "PC10",
-        "!"
-      ],
-      "download_url": "Power%20Blade%20%28PC10%29%20%5B%21%5D.nes",
-      "file_size": 270352,
-      "sha256": "689c4cd0a2ef045433c57feabd02b4b1ef2ee9a432e9892766f0e9531d2949d1",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6b94c25458f65173b3326cf8.png"
-    },
-    {
-      "name": "Power Blade 2 (U) [p]",
-      "genre": "动作游戏",
-      "publisher": "Taito",
-      "tags": [
-        "U",
-        "p"
-      ],
-      "download_url": "Power%20Blade%202%20%28U%29%20%5Bp%5D.nes",
-      "file_size": 262160,
-      "sha256": "f34ec3483690d7cd4299c976e73191b1f36954e9f15ce77d1cc1290154121008",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/5f61a14c92826b9cf43b9fbb.png"
     },
     {
       "name": "Power Blazer (J)",
@@ -13799,16 +12760,6 @@
       "sha256": "fae9e6333a1f32ec6a185cfa4a58081aaf7805bf306475391b3939599125b660",
       "mapper": 3,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a1caf373d34754af742a4282.png"
-    },
-    {
-      "name": "PowerRangers2",
-      "genre": "动作游戏",
-      "publisher": "Taito",
-      "download_url": "PowerRangers2.nes",
-      "file_size": 262160,
-      "sha256": "72c39b1b4b58d6fe94635eed20153c2c48ff4f9bcccaf5ba07a449289e12f9c0",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d4382caead08af8be39ea0ad.png"
     },
     {
       "name": "Predator (J)",
@@ -13954,19 +12905,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7e1329e4afb2f52a38cf2a62.png"
     },
     {
-      "name": "Quarter Back Scramble (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Quarter%20Back%20Scramble%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "8876f11ba458f323965844d3e804ee45c0235afd9691ce15bb05f978782ccd5b",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a82d26651a202a3cd7450780.png"
-    },
-    {
       "name": "Quarth (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -14110,16 +13048,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c071f92a5c5eb392be4ab394.png"
     },
     {
-      "name": "rainbowisland",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "rainbowisland.nes",
-      "file_size": 131088,
-      "sha256": "5633cd35f79c44843604898f624de52c4e8ceabd15936f2d6210dbbf720e245d",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1b1178996a528f6416b0bdc3.png"
-    },
-    {
       "name": "Rally Bike (U)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -14257,56 +13185,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d94eaa4287bbd799c6f96d02.png"
     },
     {
-      "name": "Robocop (J)",
-      "genre": "动作游戏",
-      "publisher": "Hudson Soft",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Robocop%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "4b86894c291e9ff140813ffa76ad24f8c3cb53f556ef8f0805619457b692e8ba",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ef86acc70b27684b14989612.png"
-    },
-    {
-      "name": "Robocop 3 (U)",
-      "genre": "动作游戏",
-      "publisher": "Hudson Soft",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Robocop%203%20%28U%29.nes",
-      "file_size": 262160,
-      "sha256": "52bd88e8dca43d8bbbe3c3a288ef11027d4ebce1fffae1a67abc32a1a7205452",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/75e968da6beb0225c27e501f.png"
-    },
-    {
-      "name": "Robocop Vs The Terminator (Prototype) (U)",
-      "genre": "动作游戏",
-      "publisher": "Hudson Soft",
-      "tags": [
-        "Prototype",
-        "U"
-      ],
-      "download_url": "Robocop%20Vs%20The%20Terminator%20%28Prototype%29%20%28U%29.nes",
-      "file_size": 262160,
-      "sha256": "91f009726c0085aefd0754ea0e7c1e096664d725bbca58a76dfbcc65d079c6bb",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6ab76a573ec79e7cd5a391e8.png"
-    },
-    {
-      "name": "robocop2",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "robocop2.nes",
-      "file_size": 262160,
-      "sha256": "7d8d117a356b0edf70e44117559cbea9e74f68718d35b5f7a796530bbc8c44c2",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/95eeee555ab2548bdbbb8358.png"
-    },
-    {
       "name": "Robodemons (Unl) (U)",
       "genre": "动作游戏",
       "publisher": "Hudson Soft",
@@ -14332,15 +13210,6 @@
       "sha256": "90fcc70632b622e0ea93e86a5c0d506b2dc60064cb8a8d553c8651c83ef611ea",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d92faec95b1a9424a7ca5390.png"
-    },
-    {
-      "name": "rocket",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "rocket.nes",
-      "file_size": 65552,
-      "sha256": "7c92303a6a20f59f1f4da56aaec93454739db5f0a4368b324e2cead68f26115a",
-      "mapper": 0
     },
     {
       "name": "Rod Land (J)",
@@ -14491,16 +13360,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/2cc11b050ff6b1ac55a3a62f.png"
     },
     {
-      "name": "saiyuki",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "saiyuki.nes",
-      "file_size": 131088,
-      "sha256": "8a26f9355a5d6e2049a062195694d35d2d1e701fa8b551a641d0f606375d80c3",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/034f887439e05d8f75bb38ef.png"
-    },
-    {
       "name": "saiyuki2",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -14537,10 +13396,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7c1522eede9f0388fcd06ab2.png"
     },
     {
-      "name": "samurai",
+      "name": "侍魂",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "download_url": "samurai.nes",
+      "download_url": "%E4%BE%8D%E9%AD%82.nes",
       "file_size": 393232,
       "sha256": "a278bd3c71512cf58f1d9975864fcf939fb26e393ea44d45b2606dd3319f2958",
       "mapper": 4,
@@ -14737,16 +13596,6 @@
       "sha256": "a005c39d19629150004c90c4b98485a888d494e3987a065696822f0b15440c8a",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/236526a9be8a8d0543619632.png"
-    },
-    {
-      "name": "SD 英雄总决战",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "SD%20%E8%8B%B1%E9%9B%84%E6%80%BB%E5%86%B3%E6%88%98.nes",
-      "file_size": 262160,
-      "sha256": "607e5ba591e4ad600883a3e4f18e15951fefa4ebc15f1679fb7d00e4e672c675",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/768fb3dab21532a0819cef31.png"
     },
     {
       "name": "sdhero",
@@ -15007,19 +13856,6 @@
       "file_size": 786464,
       "sha256": "1ea13d27fbf02bc8d327fc1920b4c1abc548eb098db6eaa0832bdd2e58a814d0",
       "mapper": 1
-    },
-    {
-      "name": "Shockwave (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Shockwave%20%28U%29.nes",
-      "file_size": 65552,
-      "sha256": "f888092d1ca098d5b21fc95574652272383639fb91d7ab682177bc0700fe1d64",
-      "mapper": 11,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/07527f63ed8093533dcfc512.png"
     },
     {
       "name": "Shooting Range (U)",
@@ -15296,10 +14132,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/bf5946ae114ecf3305e5f55f.png"
     },
     {
-      "name": "SOF v1b",
+      "name": "特种部队",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "download_url": "SOF%20v1b.nes",
+      "download_url": "%E7%89%B9%E7%A7%8D%E9%83%A8%E9%98%9F.nes",
       "file_size": 172048,
       "sha256": "e9e2767d014da30a755fbae202fb9a84731c92f444e8e249670d1591240d2dc8",
       "mapper": 4
@@ -15370,13 +14206,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c0ac62c0edaec7a88b9012f4.png"
     },
     {
-      "name": "Somari (UNL)",
+      "name": "音速小子（马里奥版）",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "UNL"
-      ],
-      "download_url": "Somari%20%28UNL%29.nes",
+      "download_url": "%E9%9F%B3%E9%80%9F%E5%B0%8F%E5%AD%90%EF%BC%88%E9%A9%AC%E9%87%8C%E5%A5%A5%E7%89%88%EF%BC%89.nes",
       "file_size": 524304,
       "sha256": "650164aa179ae141bfe2f3a5dca79cc665d55fac80b17155a2211ff6a896b265",
       "mapper": 4,
@@ -15406,10 +14239,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/fbefb80bf81b8fe1970db5e2.png"
     },
     {
-      "name": "Sonic_3D_Blast_5",
+      "name": "音速小子5 (经典）",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "download_url": "Sonic_3D_Blast_5.nes",
+      "download_url": "%E9%9F%B3%E9%80%9F%E5%B0%8F%E5%AD%905%20%28%E7%BB%8F%E5%85%B8%EF%BC%89%20.nes",
       "file_size": 524304,
       "sha256": "85098a6c37971547fa099dba5e35053ce52d992f5f58c76dfd9740f196bbef2c",
       "mapper": 4,
@@ -15489,42 +14322,6 @@
       "sha256": "0201456de72cc611d9143557b75e6a584336cb34d12be8dbe37301d4f2752b20",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/515e71f64c2ebcdbb2d9d1bc.png"
-    },
-    {
-      "name": "space",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "space.nes",
-      "file_size": 40976,
-      "sha256": "4d8593e1567b7ce0e2dac707d8799c5cd80784b73a91ba14e355feec8f988d8a",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/413f755b1466370117274143.png"
-    },
-    {
-      "name": "Spelunker (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Spelunker%20%28J%29.nes",
-      "file_size": 40976,
-      "sha256": "5b5b8bb2ce56461aa3766ed5e954db20bba345be1a1449ccd918a7ec04c5fca1",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/fbc32804425053e63ac55772.png"
-    },
-    {
-      "name": "Spelunker 2 - Yuusha E No Chousen (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Spelunker%202%20-%20Yuusha%20E%20No%20Chousen%20%28J%29.nes",
-      "file_size": 131088,
-      "sha256": "129f0b63b99009d1c6e11be312e6bd068f48289409ef2a95c3877084545ffebb",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ae462cd2484a35bd90c270a1.png"
     },
     {
       "name": "Spiritual Warfare (Ver 6_1) (U)",
@@ -15761,19 +14558,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/4060c51a43420006e535281b.png"
     },
     {
-      "name": "Street Fighter VI 12 Peoples (Pirate)",
-      "genre": "格斗游戏",
-      "publisher": "Capcom",
-      "tags": [
-        "Pirate"
-      ],
-      "download_url": "Street%20Fighter%20VI%2012%20Peoples%20%28Pirate%29.nes",
-      "file_size": 262160,
-      "sha256": "d6a843a4d158079c6d5fc9afcb63545acbdc918500576a0b01461394ed83beeb",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/07aab17fce9745e9a963b248.png"
-    },
-    {
       "name": "Stunt Kids (U)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -15824,18 +14608,6 @@
       "sha256": "bee730ab1dc92428f647b57e7678453c43c3bc26f1bbc847c1a23bd40aaa2442",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/491cf12d57cdcc11c574716b.png"
-    },
-    {
-      "name": "Sumo Wrestling (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Sumo%20Wrestling%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "503814a3e462fff74abe8bb025d688b15056cfd43b20f827a8a46be90f82b23e",
-      "mapper": 3
     },
     {
       "name": "sumo",
@@ -16018,19 +14790,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e307e11a99023d96c21e2227.png"
     },
     {
-      "name": "Super Monkey Daibouken (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Super%20Monkey%20Daibouken%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "e799dabfda11bade415e2e30696eed71e202c30d65ffb65257837b9684df7ff8",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/b7d53de2ceed32effa85adca.png"
-    },
-    {
       "name": "Super Pitfall (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -16107,16 +14866,6 @@
       "sha256": "ae0aaae499d472d730f0b032e358d9fdb4799330c818603a4c2d692e6c363df8",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/4ad705d1758f621e586af7dc.png"
-    },
-    {
-      "name": "superflying",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "superflying.nes",
-      "file_size": 40976,
-      "sha256": "0a1b42d873218019348d6c727355e7d3c0f9b6cf809b8fe52c32dc3ebb3f7628",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/90fbb383a751e77308ef5ca6.png"
     },
     {
       "name": "Superman (J)",
@@ -16201,32 +14950,6 @@
       "sha256": "99f939e6f62a4b89cff8449dc68e8b2861bdc3e7edfab2dd47fc23b2e8547fbb",
       "mapper": 2,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/0cc224fcd1e17ffa6ace6e8c.png"
-    },
-    {
-      "name": "T&C 2 - Thrilla's Surfari (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "T%26C%202%20-%20Thrilla%27s%20Surfari%20%28U%29.nes",
-      "file_size": 262160,
-      "sha256": "43dfba6ef16199c388269e96c5ea15cca1bc76c08b50f495221099278a628b92",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/bf0da90509a88507a8203195.png"
-    },
-    {
-      "name": "T&C Surf Design (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "T%26C%20Surf%20Design%20%28U%29.nes",
-      "file_size": 65552,
-      "sha256": "7aab110bf765a5b8bc08fc92fc9baeacde556ad9057a8fab426db8947e7c1770",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1e6ed47be26f6134dd476bdc.png"
     },
     {
       "name": "Taboo - The Sixth Sense (U)",
@@ -16490,13 +15213,13 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/de0801565ed0f57807b950e4.png"
     },
     {
-      "name": "Tekken 2 (Unl)",
+      "name": "铁拳2(中文)",
       "genre": "平台游戏",
       "publisher": "任天堂",
       "tags": [
-        "Unl"
+        "中文"
       ],
-      "download_url": "Tekken%202%20%28Unl%29.nes",
+      "download_url": "%E9%93%81%E6%8B%B32%28%E4%B8%AD%E6%96%87%29.nes",
       "file_size": 655376,
       "sha256": "11dba945a8821831514412979a01afa372f14733239d20dc909c4102fcd66a06",
       "mapper": 90,
@@ -16524,19 +15247,6 @@
       "sha256": "fd54cd1f484aec70d127ef2cf7b0a52a2309644946767ce7a79fcf25b3b8f995",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/77d86a29e1e43a713aaafa62.png"
-    },
-    {
-      "name": "Terao No Dosukoi Oozumou (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Terao%20No%20Dosukoi%20Oozumou%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "ad9acbd9960e5453379e9a76e79cd02249aa788fbe966ef5db139d1c65da84e0",
-      "mapper": 18,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/47e4cb6522bab9df42d67c6f.png"
     },
     {
       "name": "Terra Cresta (J)",
@@ -16846,30 +15556,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/f84be7cf7fe6de3ba2b1fab9.png"
     },
     {
-      "name": "Tom & Jerry (and Tuffy) (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "and Tuffy",
-        "U"
-      ],
-      "download_url": "Tom%20%26%20Jerry%20%28and%20Tuffy%29%20%28U%29.nes",
-      "file_size": 262160,
-      "sha256": "9557237573db52cf71aa871d39fc01b6144bac1e283f0c9f132dcf4da1eaf610",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/11d4c03afe769be8b92e2ace.png"
-    },
-    {
-      "name": "Tom&Jerry3",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "Tom%26Jerry3.nes",
-      "file_size": 524304,
-      "sha256": "3511a0459ee011f600825039beba3745bc255b8cb2275901594c4f96063bd254",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/eca0b2af412b0af53eb86915.png"
-    },
-    {
       "name": "Tonjan! (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -16920,19 +15606,6 @@
       "sha256": "768a70777f1293869690b380e3f4fcd6954033e17866e2a01a428a7d6ca44be6",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e175e9709af03a620a4c505b.png"
-    },
-    {
-      "name": "Top Striker (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Top%20Striker%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "715b7a06c759319d6877f03d7c898240279a34b92459dc6fbff0b40e9d92195b",
-      "mapper": 19,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ac35eae263e719a1babc0447.png"
     },
     {
       "name": "Touch Down Fever (J)",
@@ -17024,19 +15697,6 @@
       "sha256": "fba1b58aeb404f72e6480d09e31ce301b76e3adcca9efc758ca444ae1913b07d",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e38924c2fa499640d5af5b43.png"
-    },
-    {
-      "name": "Transformers - Convoy No Nazo (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Transformers%20-%20Convoy%20No%20Nazo%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "d1177858e34a60fdd6f33f96e8ee6132a921640102ab8ca65662608fc12e89ca",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/bbe748fa44454a27e398a383.png"
     },
     {
       "name": "Treasure Master (U)",
@@ -17219,19 +15879,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1c831d2bd578f3c2f2cce8c0.png"
     },
     {
-      "name": "Ultraman Kurabu (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Ultraman%20Kurabu%20%28J%29.nes",
-      "file_size": 393232,
-      "sha256": "5ddadef5721c1fa6a51791ea4c162cfdb82f8862410ab14e7e699731d93e3672",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6363be3805ed85dbb2800b96.png"
-    },
-    {
       "name": "Ultraman Kurabu 2 - Kaettekita Ultraman (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -17297,19 +15944,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/63b074137838bfcbd79f9490.png"
     },
     {
-      "name": "US Championship V'Ball (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "US%20Championship%20V%27Ball%20%28J%29.nes",
-      "file_size": 262160,
-      "sha256": "e427eeb091f6b36c1ff768c6f85fbf1041887fe915b37e54a21691e8cd67d0a8",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/33681f070e526e5e73e3cb35.png"
-    },
-    {
       "name": "Ushio To Tora - Shinen No Daiyou (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -17349,19 +15983,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6b5df4b3b65ab961bbb8c014.png"
     },
     {
-      "name": "Valkyrie No Bouken - Toki No Kagi Densetsu (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Valkyrie%20No%20Bouken%20-%20Toki%20No%20Kagi%20Densetsu%20%28J%29.nes",
-      "file_size": 65552,
-      "sha256": "9cbf5eb4ca373489c35313a79e6ed52f80566b92cbe2b02610703186c1ecb199",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/6642e1e742627924de43002b.png"
-    },
-    {
       "name": "Vegas Connection (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -17386,32 +16007,6 @@
       "sha256": "05db2fc73036674c306b27b62bc240d5a7167ae41068b3f9f05592a763c310e3",
       "mapper": 1,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8a1614f2e0e22e7cf8f52498.png"
-    },
-    {
-      "name": "Vindicators (U)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "U"
-      ],
-      "download_url": "Vindicators%20%28U%29.nes",
-      "file_size": 98320,
-      "sha256": "f989f7ddbe5bfac1733f6dcb917e339b771b3b14e651e7a65962b3749a5f7a48",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3eed7ecfe0c356a53bffafe4.png"
-    },
-    {
-      "name": "Volguard 2 (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Volguard%202%20%28J%29.nes",
-      "file_size": 40976,
-      "sha256": "2430e69c5e8bf9d64c719bc696efa8d7453c4273d4776e3fee07181115a51298",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/35e04dbc6ebc73da4ee9d986.png"
     },
     {
       "name": "vs slalom",
@@ -17454,19 +16049,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7d253cd56f641132064e2575.png"
     },
     {
-      "name": "Wai Wai World 2 - SOS!! Paseri Jou (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Wai%20Wai%20World%202%20-%20SOS%21%21%20Paseri%20Jou%20%28J%29.nes",
-      "file_size": 393232,
-      "sha256": "575b0346e5e2ed7186d95c2b5f67fe7b51f18514edc0cf84b745b31688443587",
-      "mapper": 21,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/85f4ca0d286b24c3582fcdf8.png"
-    },
-    {
       "name": "Wai Xin Zhan Shi",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -17475,16 +16057,6 @@
       "sha256": "efa36c857d4c46d522570437f18dbdb8c0f9675bd0d9dc9b6b1e63e566a87490",
       "mapper": 242,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3192a29e3fb98deff81c6c9f.png"
-    },
-    {
-      "name": "WaitAndSee",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "WaitAndSee.nes",
-      "file_size": 393232,
-      "sha256": "19f46ec0b87e2745a5d9246e8e1a389200b46a88a8983b71c5f550352180d214",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/83617cb2a09d906561b0b277.png"
     },
     {
       "name": "Wall Street Kid (U)",
@@ -17523,19 +16095,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ce64e7c6da96f534c69b8009.png"
     },
     {
-      "name": "Wanpaku Duck Yume Bouken (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Wanpaku%20Duck%20Yume%20Bouken%20%28J%29.nes",
-      "file_size": 131088,
-      "sha256": "94583908737277d861c7dc0c678bcbefe664ae37d7fb937d930bcaa8bf7a5b91",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/5afe322cbe4821e90c4962f8.png"
-    },
-    {
       "name": "warehn18",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -17545,13 +16104,10 @@
       "mapper": 0
     },
     {
-      "name": "Wario No Mori (J)",
+      "name": "瓦里奥森林",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Wario%20No%20Mori%20%28J%29.nes",
+      "download_url": "%E7%93%A6%E9%87%8C%E5%A5%A5%E6%A3%AE%E6%9E%97.nes",
       "file_size": 524304,
       "sha256": "02805e59b98179ed637ba9d50e0d69636ad8e6154358919f268f02d1355fa981",
       "mapper": 4,
@@ -17840,19 +16396,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/69f28ab30245ef741fce3810.png"
     },
     {
-      "name": "Woody Poko (J)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "J"
-      ],
-      "download_url": "Woody%20Poko%20%28J%29.nes",
-      "file_size": 131088,
-      "sha256": "d0cdf248065d3f57e4b42c984b64f562e3152c45b56c6a209e1bc6063626d884",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a1a3db867b0f65f122368e26.png"
-    },
-    {
       "name": "World Boxing (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -17967,16 +16510,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/016160062abee81a95eb149b.png"
     },
     {
-      "name": "xmem",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "xmem.nes",
-      "file_size": 131088,
-      "sha256": "f60b26447e446d5d5613c785471de9ccf6c85b1d91a9aef6c3a25e31a199615b",
-      "mapper": 2,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/97baa11abd2ad8c7a55066bf.png"
-    },
-    {
       "name": "Yaji Kita Chin Douchuu (J)",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -18049,13 +16582,13 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e385eb3229c81148594a367f.png"
     },
     {
-      "name": "Yong Ze Do Re Long 6 (C)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
+      "name": "勇者斗恶龙3(中文)",
+      "genre": "角色扮演",
+      "publisher": "Enix",
       "tags": [
-        "C"
+        "中文"
       ],
-      "download_url": "Yong%20Ze%20Do%20Re%20Long%206%20%28C%29.nes",
+      "download_url": "%E5%8B%87%E8%80%85%E6%96%97%E6%81%B6%E9%BE%993%28%E4%B8%AD%E6%96%87%29.nes",
       "file_size": 524304,
       "sha256": "c2efeb3595194b81840d36d44ef6cbee08f644f440f8abce60e8ac75d48d8a6c",
       "mapper": 245,
@@ -18088,13 +16621,10 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/41f2d7b00bc1d93feee75492.png"
     },
     {
-      "name": "Yoshi No Tamago (C)",
+      "name": "耀奇之神奇蛋仔",
       "genre": "平台游戏",
       "publisher": "任天堂",
-      "tags": [
-        "C"
-      ],
-      "download_url": "Yoshi%20No%20Tamago%20%28C%29.nes",
+      "download_url": "%E8%80%80%E5%A5%87%E4%B9%8B%E7%A5%9E%E5%A5%87%E8%9B%8B%E4%BB%94.nes",
       "file_size": 163856,
       "sha256": "d7a5c187ed3d6f9a0d20a0eed6017dfe5f7defdf12b1f671952e3b092a09f4d9",
       "mapper": 1,
@@ -18273,16 +16803,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8f051863bd81f73b1db5b204.png"
     },
     {
-      "name": "侍魂",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E4%BE%8D%E9%AD%82.nes",
-      "file_size": 393232,
-      "sha256": "a278bd3c71512cf58f1d9975864fcf939fb26e393ea44d45b2606dd3319f2958",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/436fdbd667f8609cd0da53cd.png"
-    },
-    {
       "name": "侍魂III",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -18331,19 +16851,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/e1700aa51379bd2d319e6f86.png"
     },
     {
-      "name": "勇者斗恶龙3(中文)",
-      "genre": "角色扮演",
-      "publisher": "Enix",
-      "tags": [
-        "中文"
-      ],
-      "download_url": "%E5%8B%87%E8%80%85%E6%96%97%E6%81%B6%E9%BE%993%28%E4%B8%AD%E6%96%87%29.nes",
-      "file_size": 524304,
-      "sha256": "c2efeb3595194b81840d36d44ef6cbee08f644f440f8abce60e8ac75d48d8a6c",
-      "mapper": 245,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d4355be1504863f9a820ca3d.png"
-    },
-    {
       "name": "勇者斗恶龙4中文版",
       "genre": "角色扮演",
       "publisher": "Enix",
@@ -18352,19 +16859,6 @@
       "sha256": "c7bde6455b13ae0c2f90cd680e60cc9250e22fd1369cd88610b27d4fe7e45fbe",
       "mapper": 245,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/4400942a3fe48bb86b2f3459.png"
-    },
-    {
-      "name": "勇者斗恶龙6(中文)",
-      "genre": "角色扮演",
-      "publisher": "Enix",
-      "tags": [
-        "中文"
-      ],
-      "download_url": "%E5%8B%87%E8%80%85%E6%96%97%E6%81%B6%E9%BE%996%28%E4%B8%AD%E6%96%87%29.nes",
-      "file_size": 524304,
-      "sha256": "c2efeb3595194b81840d36d44ef6cbee08f644f440f8abce60e8ac75d48d8a6c",
-      "mapper": 245,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d4355be1504863f9a820ca3d.png"
     },
     {
       "name": "勇者斗恶龙7(中文)",
@@ -18391,16 +16885,6 @@
       "sha256": "80dae8d9ddfc97037626faec3e280d92884908b8f360e3a467db4559cfec028b",
       "mapper": 227,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/693ab53da1a080aea4fd8b95.png"
-    },
-    {
-      "name": "印地安那琼斯-毁灭之庙",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E5%8D%B0%E5%9C%B0%E5%AE%89%E9%82%A3%E7%90%BC%E6%96%AF-%E6%AF%81%E7%81%AD%E4%B9%8B%E5%BA%99.nes",
-      "file_size": 196624,
-      "sha256": "0d1c79d9daf4459eafa01ec30656426ec049246aba3ca654b6c64d2d81ab8cd8",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/15f54c60b68ff9e74576f051.png"
     },
     {
       "name": "口袋妖怪金",
@@ -18434,16 +16918,6 @@
       "mapper": 4
     },
     {
-      "name": "地道战",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E5%9C%B0%E9%81%93%E6%88%98.nes",
-      "file_size": 524304,
-      "sha256": "74bc6db30fbbd7a502022a45cf4674388c3f472733b016065120ba53b2bad3eb",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/8dd21e44c479b67ba80ccb2d.png"
-    },
-    {
       "name": "基督山恩仇记",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -18474,25 +16948,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a85f277ee81a7f9e980cb93f.png"
     },
     {
-      "name": "妖怪大魔境",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E5%A6%96%E6%80%AA%E5%A4%A7%E9%AD%94%E5%A2%83.nes",
-      "file_size": 589856,
-      "sha256": "925dcdf8cff07135cf27c569e0be3c89088fa1311ce1f4762d7c79aae0b281d9",
-      "mapper": 3,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/1335f3bab00445d103e1e8a8.png"
-    },
-    {
-      "name": "学习卡",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E5%AD%A6%E4%B9%A0%E5%8D%A1.nes",
-      "file_size": 524304,
-      "sha256": "66e12c5b9a38dd742ded605fd83eb4b4af1facf997eab29d8fa30ecaaf7b3e14",
-      "mapper": 241
-    },
-    {
       "name": "封神榜",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -18501,26 +16956,6 @@
       "sha256": "f3596ffda5c1b83821e58d15827a3a2fbc94c85352b7a5b834c1039e70509a25",
       "mapper": 246,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/406bb9ea8a66ff39415cd8cb.png"
-    },
-    {
-      "name": "小偷抢银行",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E5%B0%8F%E5%81%B7%E6%8A%A2%E9%93%B6%E8%A1%8C.nes",
-      "file_size": 40976,
-      "sha256": "bbd3eea198e36abe259111958de144376dc470fa2600e5b4ecf6bce9eec0105a",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/129044789d912b1d63aa8574.png"
-    },
-    {
-      "name": "小飞侠",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E5%B0%8F%E9%A3%9E%E4%BE%A0.nes",
-      "file_size": 786464,
-      "sha256": "f4793f3e6b8e733f8459b4f7ace2636f67388082023f3d45d393cce3b82df6c6",
-      "mapper": 33,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/0b3b3318f4d00a3b365023a1.png"
     },
     {
       "name": "岳飞传",
@@ -18542,16 +16977,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/4b9d49920a51e4de0a56f956.png"
     },
     {
-      "name": "希魔复活",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E5%B8%8C%E9%AD%94%E5%A4%8D%E6%B4%BB.nes",
-      "file_size": 786464,
-      "sha256": "c9d450846b18ceabd1bb9347818772b18e4f2544a5785d0c0d6724514318d4b3",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/502734c30e64ae8e3778bb66.png"
-    },
-    {
       "name": "异形 中文",
       "genre": "动作游戏",
       "publisher": "20th Century Fox",
@@ -18570,16 +16995,6 @@
       "sha256": "c79d6268a31ad0291a4d9af947b45dfe4eede9a62960a33f34565716ee75ab66",
       "mapper": 34,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/cf5f875807a9a92c2bea9e25.png"
-    },
-    {
-      "name": "异形3",
-      "genre": "动作游戏",
-      "publisher": "20th Century Fox",
-      "download_url": "%E5%BC%82%E5%BD%A23.nes",
-      "file_size": 262160,
-      "sha256": "5c9ae2a6a6304a7d28a7461a0370b68dfe4d3d1a812f6e47eb89a7c0dcc99240",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ed8edbcf0a213fa8fc8f8233.png"
     },
     {
       "name": "快打传说",
@@ -18631,16 +17046,6 @@
       "sha256": "143a6e31e7d98fe38f68110cbea2e1c71836a4937d2c672d61a80eee86db87c7",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/eda6ff7be92f6303eea06277.png"
-    },
-    {
-      "name": "星际坦克",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E6%98%9F%E9%99%85%E5%9D%A6%E5%85%8B.nes",
-      "file_size": 98320,
-      "sha256": "f989f7ddbe5bfac1733f6dcb917e339b771b3b14e651e7a65962b3749a5f7a48",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3eed7ecfe0c356a53bffafe4.png"
     },
     {
       "name": "星际战士",
@@ -18752,26 +17157,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/60711c9e5f8075f0f825df93.png"
     },
     {
-      "name": "烟山90坦克",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%83%9F%E5%B1%B190%E5%9D%A6%E5%85%8B.nes",
-      "file_size": 40976,
-      "sha256": "ec453e7e3cc1d49d11d5860ced7f9e1235e2c7d33927bd6073b631754dc08dbb",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/574d93ab58d985b1fa3507e3.png"
-    },
-    {
-      "name": "烟山坦克1990",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%83%9F%E5%B1%B1%E5%9D%A6%E5%85%8B1990.nes",
-      "file_size": 40976,
-      "sha256": "ec453e7e3cc1d49d11d5860ced7f9e1235e2c7d33927bd6073b631754dc08dbb",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/574d93ab58d985b1fa3507e3.png"
-    },
-    {
       "name": "爆笑三国",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -18792,25 +17177,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a43bbcb6263425b45e9ac57b.png"
     },
     {
-      "name": "特救指令汉化版0.8",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%89%B9%E6%95%91%E6%8C%87%E4%BB%A4%E6%B1%89%E5%8C%96%E7%89%880.8.nes",
-      "file_size": 262160,
-      "sha256": "38db3c44015729a434a01cf4d0a5687e3ac877c4985d2a622bbad779d5226d10",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a43bbcb6263425b45e9ac57b.png"
-    },
-    {
-      "name": "特种部队",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%89%B9%E7%A7%8D%E9%83%A8%E9%98%9F.nes",
-      "file_size": 172048,
-      "sha256": "e9e2767d014da30a755fbae202fb9a84731c92f444e8e249670d1591240d2dc8",
-      "mapper": 4
-    },
-    {
       "name": "狮子王3",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -18819,16 +17185,6 @@
       "sha256": "11dd647cd7bd1f5fcc5bf0b345c61261a9e0facba796d024c17ba5d2dcd466ea",
       "mapper": 4,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c3eabb22770b205580e2fcff.png"
-    },
-    {
-      "name": "瓦里奥森林",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%93%A6%E9%87%8C%E5%A5%A5%E6%A3%AE%E6%9E%97.nes",
-      "file_size": 524304,
-      "sha256": "02805e59b98179ed637ba9d50e0d69636ad8e6154358919f268f02d1355fa981",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c8c38471e311aaa9024b7237.png"
     },
     {
       "name": "生化危机",
@@ -18848,16 +17204,6 @@
       "file_size": 524304,
       "sha256": "818af5535e8d0767ea928a04d5da680df9fa9c2f134f8ea10fda53581d184437",
       "mapper": 4
-    },
-    {
-      "name": "竞速类 -公路赛车",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%AB%9E%E9%80%9F%E7%B1%BB%20-%E5%85%AC%E8%B7%AF%E8%B5%9B%E8%BD%A6.nes",
-      "file_size": 65552,
-      "sha256": "bb6029af4dfd6404772dc8c788113ba74d45b52fd8f120ddb7a607c9ecf45922",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/78f1a67cdd428d692655a27a.png"
     },
     {
       "name": "竞速类 -南极大冒险",
@@ -18880,36 +17226,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/f2de150d12b3de5896835948.png"
     },
     {
-      "name": "终东坦克大战",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%BB%88%E4%B8%9C%E5%9D%A6%E5%85%8B%E5%A4%A7%E6%88%98.nes",
-      "file_size": 262160,
-      "sha256": "5d1290f5a3bdd6b6f029a5b384e1c0ae59c56147fd0aafbd0e2aff6fc9bf3905",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/430e6ba77fcd8acf17641721.png"
-    },
-    {
-      "name": "绿野仙踪",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%BB%BF%E9%87%8E%E4%BB%99%E8%B8%AA.nes",
-      "file_size": 524304,
-      "sha256": "29de033fb8d73f4f04864d773c080198ef9f2a61c448f7990000f1845a9e712d",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7feae08875405b900f281e2c.png"
-    },
-    {
-      "name": "美女与野兽",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E7%BE%8E%E5%A5%B3%E4%B8%8E%E9%87%8E%E5%85%BD.nes",
-      "file_size": 393232,
-      "sha256": "e161b8badf2ab975ba455f7caddbd2d79f4a2ae3b8063b1b0830681b58d98b0f",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/3a48b8acc04552a629b76d23.png"
-    },
-    {
       "name": "翼人",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -18918,16 +17234,6 @@
       "sha256": "d0accef19b6a838c6bbf4c502e0011a3eea42de0ef3e20fb61bdf53ca111f1ad",
       "mapper": 66,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c35db3824f078201ffe670f3.png"
-    },
-    {
-      "name": "耀奇之神奇蛋仔",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E8%80%80%E5%A5%87%E4%B9%8B%E7%A5%9E%E5%A5%87%E8%9B%8B%E4%BB%94.nes",
-      "file_size": 163856,
-      "sha256": "d7a5c187ed3d6f9a0d20a0eed6017dfe5f7defdf12b1f671952e3b092a09f4d9",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/32d416e7c091a908451e61d1.png"
     },
     {
       "name": "英雄传奇(中文)",
@@ -19012,26 +17318,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/a934f444c3403af3af8c84d0.png"
     },
     {
-      "name": "越野机车",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E8%B6%8A%E9%87%8E%E6%9C%BA%E8%BD%A6.nes",
-      "file_size": 24592,
-      "sha256": "103c19dad4b3db3c3cca935bae1cfe4ee025a3b927f32f0eeef11efc232362a4",
-      "mapper": 64,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c02320faaf92fe0d03c2ae7d.png"
-    },
-    {
-      "name": "踢王",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E8%B8%A2%E7%8E%8B.nes",
-      "file_size": 262160,
-      "sha256": "4505d791f12354935a388428906808a2ef48f92e322ee27a2f3ad55706cac3e5",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/fb4940a8dd33b5980ac8fb40.png"
-    },
-    {
       "name": "野狼突击队",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -19045,32 +17331,6 @@
       "genre": "平台游戏",
       "publisher": "任天堂",
       "download_url": "%E9%93%81%E6%8B%B3.nes",
-      "file_size": 393232,
-      "sha256": "60cf78bf80a228c2b7555e89be863a635a0c113f93d6491fb27dd96432b3c688",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/2889c08efffde60dfcbd44ee.png"
-    },
-    {
-      "name": "铁拳2(中文)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "中文"
-      ],
-      "download_url": "%E9%93%81%E6%8B%B32%28%E4%B8%AD%E6%96%87%29.nes",
-      "file_size": 655376,
-      "sha256": "11dba945a8821831514412979a01afa372f14733239d20dc909c4102fcd66a06",
-      "mapper": 90,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/43b0cf19e2361c7a8e5f2a93.png"
-    },
-    {
-      "name": "铁拳3(中文)",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "tags": [
-        "中文"
-      ],
-      "download_url": "%E9%93%81%E6%8B%B33%28%E4%B8%AD%E6%96%87%29.nes",
       "file_size": 393232,
       "sha256": "60cf78bf80a228c2b7555e89be863a635a0c113f93d6491fb27dd96432b3c688",
       "mapper": 4,
@@ -19097,71 +17357,12 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/f136beffae29ef0e5db9dbe7.png"
     },
     {
-      "name": "阿贝道X",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%98%BF%E8%B4%9D%E9%81%93X.nes",
-      "file_size": 262160,
-      "sha256": "aeed2da3e492ab1a55b1ac8fcb149ba06b0e3125d47281833b541e1b89b67552",
-      "mapper": 1,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/26aa6b72cc697f3bc1e8174e.png"
-    },
-    {
-      "name": "音速小子5 (经典）",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%9F%B3%E9%80%9F%E5%B0%8F%E5%AD%905%20%28%E7%BB%8F%E5%85%B8%EF%BC%89%20.nes",
-      "file_size": 524304,
-      "sha256": "85098a6c37971547fa099dba5e35053ce52d992f5f58c76dfd9740f196bbef2c",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/b899d6b681dc707daeb31686.png"
-    },
-    {
-      "name": "音速小子（马里奥版）",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%9F%B3%E9%80%9F%E5%B0%8F%E5%AD%90%EF%BC%88%E9%A9%AC%E9%87%8C%E5%A5%A5%E7%89%88%EF%BC%89.nes",
-      "file_size": 524304,
-      "sha256": "650164aa179ae141bfe2f3a5dca79cc665d55fac80b17155a2211ff6a896b265",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/7af575631eb66afca7dd03ff.png"
-    },
-    {
-      "name": "马戏团",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%A9%AC%E6%88%8F%E5%9B%A2.nes",
-      "file_size": 24592,
-      "sha256": "615b748f72a242da909d9064d83490b57dc88421cbddb17cd9204bf149063129",
-      "mapper": 0,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/2de0dba02290c017640df491.png"
-    },
-    {
       "name": "魔导士阴谋",
       "genre": "平台游戏",
       "publisher": "任天堂",
       "download_url": "%E9%AD%94%E5%AF%BC%E5%A3%AB%E9%98%B4%E8%B0%8B.nes",
       "file_size": 524304,
       "sha256": "b54415ddfaaee028c6785712b06948e784403c341d8c8df30e956d00c0c5dcbe",
-      "mapper": 4
-    },
-    {
-      "name": "魔法门之英雄无敌",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%AD%94%E6%B3%95%E9%97%A8%E4%B9%8B%E8%8B%B1%E9%9B%84%E6%97%A0%E6%95%8C.nes",
-      "file_size": 524304,
-      "sha256": "ae85da6a6605b57ae21ba60ff634484c5825293486717d4cb385e9b99baa1e99",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c29d974c4de0c812a2a62726.png"
-    },
-    {
-      "name": "魔神法师",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%AD%94%E7%A5%9E%E6%B3%95%E5%B8%88.nes",
-      "file_size": 524304,
-      "sha256": "f5f167735e41df75840a583d20392a85d46c5068d2d1e28f3479606ba2554820",
       "mapper": 4
     },
     {
@@ -19175,26 +17376,6 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/06d0291b88838cbdf4885e3b.png"
     },
     {
-      "name": "黑暗之蛊",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%BB%91%E6%9A%97%E4%B9%8B%E8%9B%8A.nes",
-      "file_size": 524304,
-      "sha256": "c79d6268a31ad0291a4d9af947b45dfe4eede9a62960a33f34565716ee75ab66",
-      "mapper": 34,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/cf5f875807a9a92c2bea9e25.png"
-    },
-    {
-      "name": "龙牙",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%BE%99%E7%89%99.nes",
-      "file_size": 131088,
-      "sha256": "89da2efb6db242ff51c28874b85df88f7bc9337ef16721ac004e3d6a7cfc81a4",
-      "mapper": 4,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/c9b32b0afba18a79883d570b.png"
-    },
-    {
       "name": "龙珠Z",
       "genre": "平台游戏",
       "publisher": "任天堂",
@@ -19203,16 +17384,6 @@
       "sha256": "11586339e4f8833846e0894ee7e590d4fa0e0c7e9dde5ccc5988ad9ce6d42d2a",
       "mapper": 16,
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/ce3eac4994c9d17c027ad9f9.png"
-    },
-    {
-      "name": "龙珠Z3",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%BE%99%E7%8F%A0Z3.nes",
-      "file_size": 524304,
-      "sha256": "03289e2dddefea61415fa80949892896cdb0f4224afd4a125e426900ced14351",
-      "mapper": 17,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/64ece5ddf642fa27bf5fc051.png"
     },
     {
       "name": "龙珠Z外传",
@@ -19225,22 +17396,237 @@
       "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/d195b34d144ff5cb9e436857.png"
     },
     {
-      "name": "龙珠Z天下第一比武大会",
-      "genre": "平台游戏",
-      "publisher": "任天堂",
-      "download_url": "%E9%BE%99%E7%8F%A0Z%E5%A4%A9%E4%B8%8B%E7%AC%AC%E4%B8%80%E6%AF%94%E6%AD%A6%E5%A4%A7%E4%BC%9A.nes",
-      "file_size": 262160,
-      "sha256": "4c04158f659346b8873e47d898d1af6103849be068d8cb5e9064dbc3d5d3acd0",
-      "mapper": 16,
-      "screenshot_url": "https://raw.githubusercontent.com/while-coder/nes-roms/main/screenshots/604a2322e1874ae45f8ecc24.png"
-    },
-    {
       "name": "龙珠英雄",
       "genre": "平台游戏",
       "publisher": "任天堂",
       "download_url": "%E9%BE%99%E7%8F%A0%E8%8B%B1%E9%9B%84.nes",
       "file_size": 262160,
       "sha256": "f2fa5c9e40dc68e25fc9d9a4d5f2d5c9179c393d16c0d4e76f843aa17a6df981",
+      "mapper": 4
+    },
+    {
+      "name": "大金刚合集",
+      "genre": "合集",
+      "publisher": "任天堂",
+      "tags": [
+        "合卡",
+        "官方合卡",
+        "U",
+        "E"
+      ],
+      "download_url": "Donkey%20Kong%20Classics%20%28USA%2C%20Europe%29.nes",
+      "file_size": 49168,
+      "sha256": "1136453809e5681318b8115ad23b7f769a7ada1f8648090fc006c39cfe80da61",
+      "mapper": 3
+    },
+    {
+      "name": "超级玛丽 + 打鸭子",
+      "genre": "合集",
+      "publisher": "任天堂",
+      "tags": [
+        "合卡",
+        "官方合卡",
+        "U",
+        "光枪"
+      ],
+      "download_url": "Super%20Mario%20Bros.%20%2B%20Duck%20Hunt%20%28USA%29.nes",
+      "file_size": 81936,
+      "sha256": "23ec3f6bb68f8774070ce936869e7f62ac3490449f58e62d6ed33a0fb385d456",
+      "mapper": 66
+    },
+    {
+      "name": "100 合 1（Contra Function 16）",
+      "genre": "合集",
+      "publisher": "Supervision",
+      "tags": [
+        "合卡",
+        "亚洲版",
+        "未授权"
+      ],
+      "download_url": "100-in-1%20Contra%20Function%2016%20%28Asia%29.nes",
+      "file_size": 1048592,
+      "sha256": "771bb80ed6753a2d7659b72c5e6b3c15f55abf80853650bfe52e7620abb38275",
+      "mapper": 15
+    },
+    {
+      "name": "双截龙（Double Dragon）",
+      "genre": "动作游戏",
+      "publisher": "Tradewest",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Double%20Dragon%20%28USA%29.nes",
+      "file_size": 262160,
+      "sha256": "e00583f6db4cf3709416e93c5c9e5cafe92fbde9a3a1da34cd30770c5d20a2d9",
+      "mapper": 1
+    },
+    {
+      "name": "大金刚（Donkey Kong）",
+      "genre": "平台游戏",
+      "publisher": "任天堂",
+      "tags": [
+        "World"
+      ],
+      "download_url": "Donkey%20Kong%20%28World%29%20%28Rev%201%29.nes",
+      "file_size": 24592,
+      "sha256": "f9f026fd3560eeb03be9f6d1efa329b4c71d562caf06d4a5a691e5342f8da8e6",
+      "mapper": 0
+    },
+    {
+      "name": "打鸭子（Duck Hunt）",
+      "genre": "射击游戏",
+      "publisher": "任天堂",
+      "tags": [
+        "World",
+        "光枪"
+      ],
+      "download_url": "Duck%20Hunt%20%28World%29.nes",
+      "file_size": 24592,
+      "sha256": "ca0d31e6f3aa70204fa5af67803c6533851a28fa48a133e15d772d3667fa675a",
+      "mapper": 0
+    },
+    {
+      "name": "R.C. Pro-Am",
+      "genre": "竞速游戏",
+      "publisher": "任天堂",
+      "tags": [
+        "U"
+      ],
+      "download_url": "R.C.%20Pro-Am%20%28USA%29.nes",
+      "file_size": 65552,
+      "sha256": "39ee89848bd54f4220fb90643938d64702eb4bddeb1b58752c0b0e8a0aa8c407",
+      "mapper": 7
+    },
+    {
+      "name": "The Simpsons: Bart vs. the Space Mutants",
+      "genre": "平台游戏",
+      "publisher": "Acclaim",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Simpsons%2C%20The%20-%20Bart%20vs.%20the%20Space%20Mutants%20%28USA%29.nes",
+      "file_size": 262160,
+      "sha256": "a1ff333a71095f7017a16675f72bc75746c618d8473fdcb950a9fe27b6606c53",
+      "mapper": 1
+    },
+    {
+      "name": "Friday the 13th",
+      "genre": "动作游戏",
+      "publisher": "LJN",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Friday%20the%2013th%20%28USA%29.nes",
+      "file_size": 65552,
+      "sha256": "3e2bfc0097f5913b72dc4c77512e9596231359484423e3a5c26bea06c67b48e4",
+      "mapper": 3
+    },
+    {
+      "name": "Gauntlet",
+      "genre": "动作游戏",
+      "publisher": "Tengen",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Gauntlet%20%28USA%29.nes",
+      "file_size": 196624,
+      "sha256": "ce094dcc69981f4afc59fc575b1a4336df46e1053b1e0f64d528de7625e5326d",
+      "mapper": 4
+    },
+    {
+      "name": "Crystalis",
+      "genre": "动作角色扮演",
+      "publisher": "SNK",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Crystalis%20%28USA%29.nes",
+      "file_size": 393232,
+      "sha256": "070d22fe760a19f8fe682873dc218537be9baee30aeb9df5f592110248e1a967",
+      "mapper": 4
+    },
+    {
+      "name": "Marble Madness",
+      "genre": "竞速游戏",
+      "publisher": "Milton Bradley",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Marble%20Madness%20%28USA%29.nes",
+      "file_size": 131088,
+      "sha256": "e9d16ef89312839afb8df4dc834e77d7eb4b3e468ff6db4b03a41d6156b4ec9b",
+      "mapper": 7
+    },
+    {
+      "name": "StarTropics",
+      "genre": "动作冒险",
+      "publisher": "任天堂",
+      "tags": [
+        "U"
+      ],
+      "download_url": "StarTropics%20%28USA%29.nes",
+      "file_size": 524304,
+      "sha256": "41b17543fa8917d933108d69c93cebe4c3d47a591ade4d07e6907c2a8b5ccac3",
+      "mapper": 68
+    },
+    {
+      "name": "Ice Hockey",
+      "genre": "体育游戏",
+      "publisher": "任天堂",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Ice%20Hockey%20%28USA%29.nes",
+      "file_size": 40976,
+      "sha256": "3ea8ec4486efc6c925704177505b957895171066cea2d4d80527798b23330bd3",
+      "mapper": 0
+    },
+    {
+      "name": "Maniac Mansion",
+      "genre": "冒险游戏",
+      "publisher": "Jaleco",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Maniac%20Mansion%20%28USA%29.nes",
+      "file_size": 262160,
+      "sha256": "e4993f1b032d00c3527811d8fb2051c3a0d40121cc3ba59398c927aa871200cd",
+      "mapper": 1
+    },
+    {
+      "name": "The Simpsons: Bartman Meets Radioactive Man",
+      "genre": "平台游戏",
+      "publisher": "Acclaim",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Simpsons%2C%20The%20-%20Bartman%20Meets%20Radioactive%20Man%20%28USA%29.nes",
+      "file_size": 393232,
+      "sha256": "09916defafbf088a0a8f0e6728f869e42e1035d6eb5bc405af96b705ef048536",
+      "mapper": 4
+    },
+    {
+      "name": "The Simpsons: Bart vs. the World",
+      "genre": "平台游戏",
+      "publisher": "Acclaim",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Simpsons%2C%20The%20-%20Bart%20vs.%20the%20World%20%28USA%29.nes",
+      "file_size": 393232,
+      "sha256": "39e9458fcc118b3646997a1604649dc90b66b3feea17b39a1d20ed90b33b0bd7",
+      "mapper": 4
+    },
+    {
+      "name": "StarTropics II: Zoda’s Revenge",
+      "genre": "动作冒险",
+      "publisher": "任天堂",
+      "tags": [
+        "U"
+      ],
+      "download_url": "Zoda%27s%20Revenge%20-%20StarTropics%20II%20%28USA%29.nes",
+      "file_size": 524304,
+      "sha256": "1ddb5cda9f1449027bf960b84ba5cad2788bff24787917d0a414c202deda0089",
       "mapper": 4
     }
   ]
